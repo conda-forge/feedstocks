@@ -120774,3 +120774,7 @@
 	url = https://github.com/conda-forge/kubectl-oidc-login-feedstock.git
 	path = feedstocks/kubectl-oidc-login
 	branch = refs/heads/main
+[submodule "table-contract-check"]
+	url = https://github.com/conda-forge/table-contract-check-feedstock.git
+	path = feedstocks/table-contract-check
+	branch = refs/heads/main
