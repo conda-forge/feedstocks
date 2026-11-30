@@ -120798,3 +120798,7 @@
 	url = https://github.com/conda-forge/rocroller-feedstock.git
 	path = feedstocks/rocroller
 	branch = refs/heads/main
+[submodule "pylimma"]
+	url = https://github.com/conda-forge/pylimma-feedstock.git
+	path = feedstocks/pylimma
+	branch = refs/heads/main
