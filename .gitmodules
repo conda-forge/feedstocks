@@ -120802,3 +120802,7 @@
 	url = https://github.com/conda-forge/pylimma-feedstock.git
 	path = feedstocks/pylimma
 	branch = refs/heads/main
+[submodule "isaaclab"]
+	url = https://github.com/conda-forge/isaaclab-feedstock.git
+	path = feedstocks/isaaclab
+	branch = refs/heads/main
