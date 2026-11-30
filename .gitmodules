@@ -120790,3 +120790,7 @@
 	url = https://github.com/conda-forge/solidcraft-feedstock.git
 	path = feedstocks/solidcraft
 	branch = refs/heads/main
+[submodule "scikit-link"]
+	url = https://github.com/conda-forge/scikit-link-feedstock.git
+	path = feedstocks/scikit-link
+	branch = refs/heads/main
