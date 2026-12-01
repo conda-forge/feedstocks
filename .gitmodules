@@ -120810,3 +120810,7 @@
 	url = https://github.com/conda-forge/rocwmma-feedstock.git
 	path = feedstocks/rocwmma
 	branch = refs/heads/main
+[submodule "r-bat"]
+	url = https://github.com/conda-forge/r-bat-feedstock.git
+	path = feedstocks/r-bat
+	branch = refs/heads/main
