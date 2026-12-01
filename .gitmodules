@@ -120806,3 +120806,7 @@
 	url = https://github.com/conda-forge/isaaclab-feedstock.git
 	path = feedstocks/isaaclab
 	branch = refs/heads/main
+[submodule "rocwmma"]
+	url = https://github.com/conda-forge/rocwmma-feedstock.git
+	path = feedstocks/rocwmma
+	branch = refs/heads/main
