@@ -120822,3 +120822,7 @@
 	url = https://github.com/conda-forge/nicopal-feedstock.git
 	path = feedstocks/nicopal
 	branch = refs/heads/main
+[submodule "openhands-sdk"]
+	url = https://github.com/conda-forge/openhands-sdk-feedstock.git
+	path = feedstocks/openhands-sdk
+	branch = refs/heads/main
