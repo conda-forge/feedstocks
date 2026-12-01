@@ -120818,3 +120818,7 @@
 	url = https://github.com/conda-forge/stablehlo-feedstock.git
 	path = feedstocks/stablehlo
 	branch = refs/heads/main
+[submodule "nicopal"]
+	url = https://github.com/conda-forge/nicopal-feedstock.git
+	path = feedstocks/nicopal
+	branch = refs/heads/main
