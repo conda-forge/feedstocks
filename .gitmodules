@@ -120826,3 +120826,7 @@
 	url = https://github.com/conda-forge/openhands-sdk-feedstock.git
 	path = feedstocks/openhands-sdk
 	branch = refs/heads/main
+[submodule "pyiraspa"]
+	url = https://github.com/conda-forge/pyiraspa-feedstock.git
+	path = feedstocks/pyiraspa
+	branch = refs/heads/main
