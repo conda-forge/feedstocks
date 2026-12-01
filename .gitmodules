@@ -120814,3 +120814,7 @@
 	url = https://github.com/conda-forge/r-bat-feedstock.git
 	path = feedstocks/r-bat
 	branch = refs/heads/main
+[submodule "stablehlo"]
+	url = https://github.com/conda-forge/stablehlo-feedstock.git
+	path = feedstocks/stablehlo
+	branch = refs/heads/main
