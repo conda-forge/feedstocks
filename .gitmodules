@@ -120830,3 +120830,7 @@
 	url = https://github.com/conda-forge/pyiraspa-feedstock.git
 	path = feedstocks/pyiraspa
 	branch = refs/heads/main
+[submodule "bshoshany-thread-pool"]
+	url = https://github.com/conda-forge/bshoshany-thread-pool-feedstock.git
+	path = feedstocks/bshoshany-thread-pool
+	branch = refs/heads/main
