@@ -120846,3 +120846,7 @@
 	url = https://github.com/conda-forge/pyausaxs-feedstock.git
 	path = feedstocks/pyausaxs
 	branch = refs/heads/main
+[submodule "libausaxs"]
+	url = https://github.com/conda-forge/libausaxs-feedstock.git
+	path = feedstocks/libausaxs
+	branch = refs/heads/main
