@@ -120834,3 +120834,7 @@
 	url = https://github.com/conda-forge/bshoshany-thread-pool-feedstock.git
 	path = feedstocks/bshoshany-thread-pool
 	branch = refs/heads/main
+[submodule "luau"]
+	url = https://github.com/conda-forge/luau-feedstock.git
+	path = feedstocks/luau
+	branch = refs/heads/main
