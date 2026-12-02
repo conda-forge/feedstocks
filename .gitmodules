@@ -120838,3 +120838,7 @@
 	url = https://github.com/conda-forge/luau-feedstock.git
 	path = feedstocks/luau
 	branch = refs/heads/main
+[submodule "beamfeat"]
+	url = https://github.com/conda-forge/beamfeat-feedstock.git
+	path = feedstocks/beamfeat
+	branch = refs/heads/main
