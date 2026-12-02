@@ -120842,3 +120842,7 @@
 	url = https://github.com/conda-forge/beamfeat-feedstock.git
 	path = feedstocks/beamfeat
 	branch = refs/heads/main
+[submodule "pyausaxs"]
+	url = https://github.com/conda-forge/pyausaxs-feedstock.git
+	path = feedstocks/pyausaxs
+	branch = refs/heads/main
