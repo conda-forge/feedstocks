@@ -120858,3 +120858,7 @@
 	url = https://github.com/conda-forge/sz-feedstock.git
 	path = feedstocks/sz
 	branch = refs/heads/main
+[submodule "pysz"]
+	url = https://github.com/conda-forge/pysz-feedstock.git
+	path = feedstocks/pysz
+	branch = refs/heads/main
