@@ -120894,3 +120894,7 @@
 	url = https://github.com/conda-forge/go-pmtiles-feedstock.git
 	path = feedstocks/go-pmtiles
 	branch = refs/heads/main
+[submodule "squawk"]
+	url = https://github.com/conda-forge/squawk-feedstock.git
+	path = feedstocks/squawk
+	branch = refs/heads/main
