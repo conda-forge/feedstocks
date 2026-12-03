@@ -120866,3 +120866,7 @@
 	url = https://github.com/conda-forge/imas-paraview-feedstock.git
 	path = feedstocks/imas-paraview
 	branch = refs/heads/main
+[submodule "lance-csr"]
+	url = https://github.com/conda-forge/lance-csr-feedstock.git
+	path = feedstocks/lance-csr
+	branch = refs/heads/main
