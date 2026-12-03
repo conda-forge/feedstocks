@@ -120886,3 +120886,7 @@
 	url = https://github.com/conda-forge/font-ttf-atkinson-hyperlegible-next-feedstock.git
 	path = feedstocks/font-ttf-atkinson-hyperlegible-next
 	branch = refs/heads/main
+[submodule "imas-cpp"]
+	url = https://github.com/conda-forge/imas-cpp-feedstock.git
+	path = feedstocks/imas-cpp
+	branch = refs/heads/main
