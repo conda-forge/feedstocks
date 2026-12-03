@@ -120870,3 +120870,7 @@
 	url = https://github.com/conda-forge/lance-csr-feedstock.git
 	path = feedstocks/lance-csr
 	branch = refs/heads/main
+[submodule "mfbo"]
+	url = https://github.com/conda-forge/mfbo-feedstock.git
+	path = feedstocks/mfbo
+	branch = refs/heads/main
