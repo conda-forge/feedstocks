@@ -120874,3 +120874,7 @@
 	url = https://github.com/conda-forge/mfbo-feedstock.git
 	path = feedstocks/mfbo
 	branch = refs/heads/main
+[submodule "calendaring-config"]
+	url = https://github.com/conda-forge/calendaring-config-feedstock.git
+	path = feedstocks/calendaring-config
+	branch = refs/heads/main
