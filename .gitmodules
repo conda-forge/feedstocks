@@ -120854,3 +120854,7 @@
 	url = https://github.com/conda-forge/flashinfer-python-feedstock.git
 	path = feedstocks/flashinfer-python
 	branch = refs/heads/main
+[submodule "sz"]
+	url = https://github.com/conda-forge/sz-feedstock.git
+	path = feedstocks/sz
+	branch = refs/heads/main
