@@ -120878,3 +120878,7 @@
 	url = https://github.com/conda-forge/calendaring-config-feedstock.git
 	path = feedstocks/calendaring-config
 	branch = refs/heads/main
+[submodule "uwtools"]
+	url = https://github.com/conda-forge/uwtools-feedstock.git
+	path = feedstocks/uwtools
+	branch = refs/heads/main
