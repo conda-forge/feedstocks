@@ -120862,3 +120862,7 @@
 	url = https://github.com/conda-forge/pysz-feedstock.git
 	path = feedstocks/pysz
 	branch = refs/heads/main
+[submodule "imas-paraview"]
+	url = https://github.com/conda-forge/imas-paraview-feedstock.git
+	path = feedstocks/imas-paraview
+	branch = refs/heads/main
