@@ -120902,3 +120902,7 @@
 	url = https://github.com/conda-forge/composable-kernel-feedstock.git
 	path = feedstocks/composable-kernel
 	branch = refs/heads/main
+[submodule "imas-java"]
+	url = https://github.com/conda-forge/imas-java-feedstock.git
+	path = feedstocks/imas-java
+	branch = refs/heads/main
