@@ -120898,3 +120898,7 @@
 	url = https://github.com/conda-forge/squawk-feedstock.git
 	path = feedstocks/squawk
 	branch = refs/heads/main
+[submodule "composable-kernel"]
+	url = https://github.com/conda-forge/composable-kernel-feedstock.git
+	path = feedstocks/composable-kernel
+	branch = refs/heads/main
