@@ -120910,3 +120910,7 @@
 	url = https://github.com/conda-forge/mlstm-kernels-feedstock.git
 	path = feedstocks/mlstm-kernels
 	branch = refs/heads/main
+[submodule "splash-inference"]
+	url = https://github.com/conda-forge/splash-inference-feedstock.git
+	path = feedstocks/splash-inference
+	branch = refs/heads/main
