@@ -120938,3 +120938,7 @@
 	url = https://github.com/conda-forge/triqs_ctint-feedstock.git
 	path = feedstocks/triqs_ctint
 	branch = refs/heads/main
+[submodule "triqs_dftkit"]
+	url = https://github.com/conda-forge/triqs_dftkit-feedstock.git
+	path = feedstocks/triqs_dftkit
+	branch = refs/heads/main
