@@ -120934,3 +120934,7 @@
 	url = https://github.com/conda-forge/anytext-feedstock.git
 	path = feedstocks/anytext
 	branch = refs/heads/main
+[submodule "triqs_ctint"]
+	url = https://github.com/conda-forge/triqs_ctint-feedstock.git
+	path = feedstocks/triqs_ctint
+	branch = refs/heads/main
