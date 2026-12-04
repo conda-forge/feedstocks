@@ -120922,3 +120922,7 @@
 	url = https://github.com/conda-forge/tirex-2-feedstock.git
 	path = feedstocks/tirex-2
 	branch = refs/heads/main
+[submodule "flashrnn"]
+	url = https://github.com/conda-forge/flashrnn-feedstock.git
+	path = feedstocks/flashrnn
+	branch = refs/heads/main
