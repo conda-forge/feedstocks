@@ -120946,3 +120946,7 @@
 	url = https://github.com/conda-forge/triqs_modest-feedstock.git
 	path = feedstocks/triqs_modest
 	branch = refs/heads/main
+[submodule "triqs_hartree_fock"]
+	url = https://github.com/conda-forge/triqs_hartree_fock-feedstock.git
+	path = feedstocks/triqs_hartree_fock
+	branch = refs/heads/main
