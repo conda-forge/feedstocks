@@ -120906,3 +120906,7 @@
 	url = https://github.com/conda-forge/imas-java-feedstock.git
 	path = feedstocks/imas-java
 	branch = refs/heads/main
+[submodule "mlstm-kernels"]
+	url = https://github.com/conda-forge/mlstm-kernels-feedstock.git
+	path = feedstocks/mlstm-kernels
+	branch = refs/heads/main
