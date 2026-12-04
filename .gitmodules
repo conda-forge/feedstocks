@@ -120926,3 +120926,7 @@
 	url = https://github.com/conda-forge/flashrnn-feedstock.git
 	path = feedstocks/flashrnn
 	branch = refs/heads/main
+[submodule "lucifer"]
+	url = https://github.com/conda-forge/lucifer-feedstock.git
+	path = feedstocks/lucifer
+	branch = refs/heads/main
