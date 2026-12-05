@@ -120950,3 +120950,7 @@
 	url = https://github.com/conda-forge/triqs_hartree_fock-feedstock.git
 	path = feedstocks/triqs_hartree_fock
 	branch = refs/heads/main
+[submodule "rocprofiler-register"]
+	url = https://github.com/conda-forge/rocprofiler-register-feedstock.git
+	path = feedstocks/rocprofiler-register
+	branch = refs/heads/main
