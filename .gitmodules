@@ -120954,3 +120954,7 @@
 	url = https://github.com/conda-forge/rocprofiler-register-feedstock.git
 	path = feedstocks/rocprofiler-register
 	branch = refs/heads/main
+[submodule "age-plugin-se"]
+	url = https://github.com/conda-forge/age-plugin-se-feedstock.git
+	path = feedstocks/age-plugin-se
+	branch = refs/heads/main
