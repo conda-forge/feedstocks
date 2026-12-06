@@ -120958,3 +120958,7 @@
 	url = https://github.com/conda-forge/age-plugin-se-feedstock.git
 	path = feedstocks/age-plugin-se
 	branch = refs/heads/main
+[submodule "tailmux"]
+	url = https://github.com/conda-forge/tailmux-feedstock.git
+	path = feedstocks/tailmux
+	branch = refs/heads/main
