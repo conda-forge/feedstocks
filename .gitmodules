@@ -121006,3 +121006,7 @@
 	url = https://github.com/conda-forge/torchgmm-feedstock.git
 	path = feedstocks/torchgmm
 	branch = refs/heads/main
+[submodule "stduuid"]
+	url = https://github.com/conda-forge/stduuid-feedstock.git
+	path = feedstocks/stduuid
+	branch = refs/heads/main
