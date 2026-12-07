@@ -120994,3 +120994,7 @@
 	url = https://github.com/conda-forge/grace-runtime-feedstock.git
 	path = feedstocks/grace-runtime
 	branch = refs/heads/main
+[submodule "jsonata-python"]
+	url = https://github.com/conda-forge/jsonata-python-feedstock.git
+	path = feedstocks/jsonata-python
+	branch = refs/heads/main
