@@ -120974,3 +120974,7 @@
 	url = https://github.com/conda-forge/libvncserver-feedstock.git
 	path = feedstocks/libvncserver
 	branch = refs/heads/main
+[submodule "novnc"]
+	url = https://github.com/conda-forge/novnc-feedstock.git
+	path = feedstocks/novnc
+	branch = refs/heads/main
