@@ -120970,3 +120970,7 @@
 	url = https://github.com/conda-forge/x11vnc-feedstock.git
 	path = feedstocks/x11vnc
 	branch = refs/heads/main
+[submodule "libvncserver"]
+	url = https://github.com/conda-forge/libvncserver-feedstock.git
+	path = feedstocks/libvncserver
+	branch = refs/heads/main
