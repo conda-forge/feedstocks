@@ -120966,3 +120966,7 @@
 	url = https://github.com/conda-forge/secs2r-feedstock.git
 	path = feedstocks/secs2r
 	branch = refs/heads/main
+[submodule "x11vnc"]
+	url = https://github.com/conda-forge/x11vnc-feedstock.git
+	path = feedstocks/x11vnc
+	branch = refs/heads/main
