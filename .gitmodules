@@ -120986,3 +120986,7 @@
 	url = https://github.com/conda-forge/firecrawl-anydoc-feedstock.git
 	path = feedstocks/firecrawl-anydoc
 	branch = refs/heads/main
+[submodule "semantic-schemas"]
+	url = https://github.com/conda-forge/semantic-schemas-feedstock.git
+	path = feedstocks/semantic-schemas
+	branch = refs/heads/main
