@@ -120990,3 +120990,7 @@
 	url = https://github.com/conda-forge/semantic-schemas-feedstock.git
 	path = feedstocks/semantic-schemas
 	branch = refs/heads/main
+[submodule "grace-runtime"]
+	url = https://github.com/conda-forge/grace-runtime-feedstock.git
+	path = feedstocks/grace-runtime
+	branch = refs/heads/main
