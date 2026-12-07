@@ -120982,3 +120982,7 @@
 	url = https://github.com/conda-forge/vst-audio-feedstock.git
 	path = feedstocks/vst-audio
 	branch = refs/heads/main
+[submodule "firecrawl-anydoc"]
+	url = https://github.com/conda-forge/firecrawl-anydoc-feedstock.git
+	path = feedstocks/firecrawl-anydoc
+	branch = refs/heads/main
