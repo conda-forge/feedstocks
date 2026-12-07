@@ -121010,3 +121010,7 @@
 	url = https://github.com/conda-forge/stduuid-feedstock.git
 	path = feedstocks/stduuid
 	branch = refs/heads/main
+[submodule "immer"]
+	url = https://github.com/conda-forge/immer-feedstock.git
+	path = feedstocks/immer
+	branch = refs/heads/main
