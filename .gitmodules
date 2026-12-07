@@ -121002,3 +121002,7 @@
 	url = https://github.com/conda-forge/bioio-czi-feedstock.git
 	path = feedstocks/bioio-czi
 	branch = refs/heads/main
+[submodule "torchgmm"]
+	url = https://github.com/conda-forge/torchgmm-feedstock.git
+	path = feedstocks/torchgmm
+	branch = refs/heads/main
