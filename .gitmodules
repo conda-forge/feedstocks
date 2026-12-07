@@ -120978,3 +120978,7 @@
 	url = https://github.com/conda-forge/novnc-feedstock.git
 	path = feedstocks/novnc
 	branch = refs/heads/main
+[submodule "vst-audio"]
+	url = https://github.com/conda-forge/vst-audio-feedstock.git
+	path = feedstocks/vst-audio
+	branch = refs/heads/main
