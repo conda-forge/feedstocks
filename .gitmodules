@@ -121074,3 +121074,7 @@
 	url = https://github.com/conda-forge/azure-mgmt-resourcegraph-feedstock.git
 	path = feedstocks/azure-mgmt-resourcegraph
 	branch = refs/heads/main
+[submodule "fastaudit"]
+	url = https://github.com/conda-forge/fastaudit-feedstock.git
+	path = feedstocks/fastaudit
+	branch = refs/heads/main
