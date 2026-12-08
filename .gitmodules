@@ -121042,3 +121042,7 @@
 	url = https://github.com/conda-forge/kitden-feedstock.git
 	path = feedstocks/kitden
 	branch = refs/heads/main
+[submodule "grid-doctor"]
+	url = https://github.com/conda-forge/grid-doctor-feedstock.git
+	path = feedstocks/grid-doctor
+	branch = refs/heads/main
