@@ -121090,3 +121090,7 @@
 	url = https://github.com/conda-forge/softioc-feedstock.git
 	path = feedstocks/softioc
 	branch = refs/heads/main
+[submodule "niimath"]
+	url = https://github.com/conda-forge/niimath-feedstock.git
+	path = feedstocks/niimath
+	branch = refs/heads/main
