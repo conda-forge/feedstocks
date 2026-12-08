@@ -121066,3 +121066,7 @@
 	url = https://github.com/conda-forge/ferreus-rbf-feedstock.git
 	path = feedstocks/ferreus-rbf
 	branch = refs/heads/main
+[submodule "autogen-ext"]
+	url = https://github.com/conda-forge/autogen-ext-feedstock.git
+	path = feedstocks/autogen-ext
+	branch = refs/heads/main
