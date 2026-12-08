@@ -121034,3 +121034,7 @@
 	url = https://github.com/conda-forge/pantab-feedstock.git
 	path = feedstocks/pantab
 	branch = refs/heads/main
+[submodule "kcorrect"]
+	url = https://github.com/conda-forge/kcorrect-feedstock.git
+	path = feedstocks/kcorrect
+	branch = refs/heads/main
