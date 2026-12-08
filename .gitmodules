@@ -121054,3 +121054,7 @@
 	url = https://github.com/conda-forge/another-redis-desktop-manager-feedstock.git
 	path = feedstocks/another-redis-desktop-manager
 	branch = refs/heads/main
+[submodule "gridpin"]
+	url = https://github.com/conda-forge/gridpin-feedstock.git
+	path = feedstocks/gridpin
+	branch = refs/heads/main
