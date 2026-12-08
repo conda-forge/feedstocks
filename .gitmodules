@@ -121050,3 +121050,7 @@
 	url = https://github.com/conda-forge/font-ttf-source-sans-3-feedstock.git
 	path = feedstocks/font-ttf-source-sans-3
 	branch = refs/heads/main
+[submodule "another-redis-desktop-manager"]
+	url = https://github.com/conda-forge/another-redis-desktop-manager-feedstock.git
+	path = feedstocks/another-redis-desktop-manager
+	branch = refs/heads/main
