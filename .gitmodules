@@ -121082,3 +121082,7 @@
 	url = https://github.com/conda-forge/libcupo-feedstock.git
 	path = feedstocks/libcupo
 	branch = refs/heads/main
+[submodule "nv-openmm-plugin"]
+	url = https://github.com/conda-forge/nv-openmm-plugin-feedstock.git
+	path = feedstocks/nv-openmm-plugin
+	branch = refs/heads/main
