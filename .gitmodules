@@ -121058,3 +121058,7 @@
 	url = https://github.com/conda-forge/gridpin-feedstock.git
 	path = feedstocks/gridpin
 	branch = refs/heads/main
+[submodule "gridpin-mcp"]
+	url = https://github.com/conda-forge/gridpin-mcp-feedstock.git
+	path = feedstocks/gridpin-mcp
+	branch = refs/heads/main
