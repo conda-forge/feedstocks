@@ -121078,3 +121078,7 @@
 	url = https://github.com/conda-forge/fastaudit-feedstock.git
 	path = feedstocks/fastaudit
 	branch = refs/heads/main
+[submodule "libcupo"]
+	url = https://github.com/conda-forge/libcupo-feedstock.git
+	path = feedstocks/libcupo
+	branch = refs/heads/main
