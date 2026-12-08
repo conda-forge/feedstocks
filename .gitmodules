@@ -121062,3 +121062,7 @@
 	url = https://github.com/conda-forge/gridpin-mcp-feedstock.git
 	path = feedstocks/gridpin-mcp
 	branch = refs/heads/main
+[submodule "ferreus-rbf"]
+	url = https://github.com/conda-forge/ferreus-rbf-feedstock.git
+	path = feedstocks/ferreus-rbf
+	branch = refs/heads/main
