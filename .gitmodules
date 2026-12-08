@@ -121098,3 +121098,7 @@
 	url = https://github.com/conda-forge/pyckles-feedstock.git
 	path = feedstocks/pyckles
 	branch = refs/heads/main
+[submodule "ssrr-midi"]
+	url = https://github.com/conda-forge/ssrr-midi-feedstock.git
+	path = feedstocks/ssrr-midi
+	branch = refs/heads/main
