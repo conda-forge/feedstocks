@@ -121086,3 +121086,7 @@
 	url = https://github.com/conda-forge/nv-openmm-plugin-feedstock.git
 	path = feedstocks/nv-openmm-plugin
 	branch = refs/heads/main
+[submodule "softioc"]
+	url = https://github.com/conda-forge/softioc-feedstock.git
+	path = feedstocks/softioc
+	branch = refs/heads/main
