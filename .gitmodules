@@ -121138,3 +121138,7 @@
 	url = https://github.com/conda-forge/opentelemetry-test-utils-feedstock.git
 	path = feedstocks/opentelemetry-test-utils
 	branch = refs/heads/main
+[submodule "vegaml"]
+	url = https://github.com/conda-forge/vegaml-feedstock.git
+	path = feedstocks/vegaml
+	branch = refs/heads/main
