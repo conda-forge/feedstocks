@@ -121150,3 +121150,7 @@
 	url = https://github.com/conda-forge/anest-asyncio-feedstock.git
 	path = feedstocks/anest-asyncio
 	branch = refs/heads/main
+[submodule "amgx"]
+	url = https://github.com/conda-forge/amgx-feedstock.git
+	path = feedstocks/amgx
+	branch = refs/heads/main
