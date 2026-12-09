@@ -121106,3 +121106,7 @@
 	url = https://github.com/conda-forge/krishiv-feedstock.git
 	path = feedstocks/krishiv
 	branch = refs/heads/main
+[submodule "opencode"]
+	url = https://github.com/conda-forge/opencode-feedstock.git
+	path = feedstocks/opencode
+	branch = refs/heads/main
