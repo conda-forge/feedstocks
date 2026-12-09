@@ -121122,3 +121122,7 @@
 	url = https://github.com/conda-forge/quickjs-ng-feedstock.git
 	path = feedstocks/quickjs-ng
 	branch = refs/heads/main
+[submodule "hipblaslt"]
+	url = https://github.com/conda-forge/hipblaslt-feedstock.git
+	path = feedstocks/hipblaslt
+	branch = refs/heads/main
