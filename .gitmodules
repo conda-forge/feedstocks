@@ -121162,3 +121162,7 @@
 	url = https://github.com/conda-forge/fastatomstruct-feedstock.git
 	path = feedstocks/fastatomstruct
 	branch = refs/heads/main
+[submodule "torch-sim-atomistic"]
+	url = https://github.com/conda-forge/torch-sim-atomistic-feedstock.git
+	path = feedstocks/torch-sim-atomistic
+	branch = refs/heads/main
