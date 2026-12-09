@@ -121134,3 +121134,7 @@
 	url = https://github.com/conda-forge/logging-utilities-feedstock.git
 	path = feedstocks/logging-utilities
 	branch = refs/heads/main
+[submodule "opentelemetry-test-utils"]
+	url = https://github.com/conda-forge/opentelemetry-test-utils-feedstock.git
+	path = feedstocks/opentelemetry-test-utils
+	branch = refs/heads/main
