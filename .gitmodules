@@ -121126,3 +121126,7 @@
 	url = https://github.com/conda-forge/hipblaslt-feedstock.git
 	path = feedstocks/hipblaslt
 	branch = refs/heads/main
+[submodule "rccl"]
+	url = https://github.com/conda-forge/rccl-feedstock.git
+	path = feedstocks/rccl
+	branch = refs/heads/main
