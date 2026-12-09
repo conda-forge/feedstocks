@@ -121154,3 +121154,7 @@
 	url = https://github.com/conda-forge/amgx-feedstock.git
 	path = feedstocks/amgx
 	branch = refs/heads/main
+[submodule "openclaw"]
+	url = https://github.com/conda-forge/openclaw-feedstock.git
+	path = feedstocks/openclaw
+	branch = refs/heads/main
