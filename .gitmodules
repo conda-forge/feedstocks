@@ -121110,3 +121110,7 @@
 	url = https://github.com/conda-forge/opencode-feedstock.git
 	path = feedstocks/opencode
 	branch = refs/heads/main
+[submodule "buildpacks"]
+	url = https://github.com/conda-forge/buildpacks-feedstock.git
+	path = feedstocks/buildpacks
+	branch = refs/heads/main
