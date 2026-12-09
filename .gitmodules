@@ -121158,3 +121158,7 @@
 	url = https://github.com/conda-forge/openclaw-feedstock.git
 	path = feedstocks/openclaw
 	branch = refs/heads/main
+[submodule "fastatomstruct"]
+	url = https://github.com/conda-forge/fastatomstruct-feedstock.git
+	path = feedstocks/fastatomstruct
+	branch = refs/heads/main
