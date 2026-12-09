@@ -121118,3 +121118,7 @@
 	url = https://github.com/conda-forge/pymcurl-feedstock.git
 	path = feedstocks/pymcurl
 	branch = refs/heads/main
+[submodule "quickjs-ng"]
+	url = https://github.com/conda-forge/quickjs-ng-feedstock.git
+	path = feedstocks/quickjs-ng
+	branch = refs/heads/main
