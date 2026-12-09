@@ -121114,3 +121114,7 @@
 	url = https://github.com/conda-forge/buildpacks-feedstock.git
 	path = feedstocks/buildpacks
 	branch = refs/heads/main
+[submodule "pymcurl"]
+	url = https://github.com/conda-forge/pymcurl-feedstock.git
+	path = feedstocks/pymcurl
+	branch = refs/heads/main
