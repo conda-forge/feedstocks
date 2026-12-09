@@ -121130,3 +121130,7 @@
 	url = https://github.com/conda-forge/rccl-feedstock.git
 	path = feedstocks/rccl
 	branch = refs/heads/main
+[submodule "logging-utilities"]
+	url = https://github.com/conda-forge/logging-utilities-feedstock.git
+	path = feedstocks/logging-utilities
+	branch = refs/heads/main
