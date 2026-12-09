@@ -121142,3 +121142,7 @@
 	url = https://github.com/conda-forge/vegaml-feedstock.git
 	path = feedstocks/vegaml
 	branch = refs/heads/main
+[submodule "balena-cli"]
+	url = https://github.com/conda-forge/balena-cli-feedstock.git
+	path = feedstocks/balena-cli
+	branch = refs/heads/main
