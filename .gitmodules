@@ -121146,3 +121146,7 @@
 	url = https://github.com/conda-forge/balena-cli-feedstock.git
 	path = feedstocks/balena-cli
 	branch = refs/heads/main
+[submodule "anest-asyncio"]
+	url = https://github.com/conda-forge/anest-asyncio-feedstock.git
+	path = feedstocks/anest-asyncio
+	branch = refs/heads/main
