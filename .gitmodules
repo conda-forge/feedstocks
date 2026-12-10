@@ -121214,3 +121214,7 @@
 	url = https://github.com/conda-forge/chonkie-feedstock.git
 	path = feedstocks/chonkie
 	branch = refs/heads/main
+[submodule "tokie"]
+	url = https://github.com/conda-forge/tokie-feedstock.git
+	path = feedstocks/tokie
+	branch = refs/heads/main
