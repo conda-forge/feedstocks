@@ -121206,3 +121206,7 @@
 	url = https://github.com/conda-forge/turbohtml-feedstock.git
 	path = feedstocks/turbohtml
 	branch = refs/heads/main
+[submodule "chonkie-core"]
+	url = https://github.com/conda-forge/chonkie-core-feedstock.git
+	path = feedstocks/chonkie-core
+	branch = refs/heads/main
