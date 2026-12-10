@@ -121178,3 +121178,7 @@
 	url = https://github.com/conda-forge/kernels-feedstock.git
 	path = feedstocks/kernels
 	branch = refs/heads/main
+[submodule "opentelemetry-util-genai"]
+	url = https://github.com/conda-forge/opentelemetry-util-genai-feedstock.git
+	path = feedstocks/opentelemetry-util-genai
+	branch = refs/heads/main
