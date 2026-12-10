@@ -121194,3 +121194,7 @@
 	url = https://github.com/conda-forge/opentelemetry-instrumentation-genai-openai-feedstock.git
 	path = feedstocks/opentelemetry-instrumentation-genai-openai
 	branch = refs/heads/main
+[submodule "opentelemetry-instrumentation-aiohttp-server"]
+	url = https://github.com/conda-forge/opentelemetry-instrumentation-aiohttp-server-feedstock.git
+	path = feedstocks/opentelemetry-instrumentation-aiohttp-server
+	branch = refs/heads/main
