@@ -121202,3 +121202,7 @@
 	url = https://github.com/conda-forge/opentelemetry-instrumentation-pymssql-feedstock.git
 	path = feedstocks/opentelemetry-instrumentation-pymssql
 	branch = refs/heads/main
+[submodule "turbohtml"]
+	url = https://github.com/conda-forge/turbohtml-feedstock.git
+	path = feedstocks/turbohtml
+	branch = refs/heads/main
