@@ -121166,3 +121166,7 @@
 	url = https://github.com/conda-forge/torch-sim-atomistic-feedstock.git
 	path = feedstocks/torch-sim-atomistic
 	branch = refs/heads/main
+[submodule "rocmlir"]
+	url = https://github.com/conda-forge/rocmlir-feedstock.git
+	path = feedstocks/rocmlir
+	branch = refs/heads/main
