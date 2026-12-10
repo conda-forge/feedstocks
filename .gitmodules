@@ -121174,3 +121174,7 @@
 	url = https://github.com/conda-forge/opentelemetry-instrumentation-exceptions-feedstock.git
 	path = feedstocks/opentelemetry-instrumentation-exceptions
 	branch = refs/heads/main
+[submodule "kernels"]
+	url = https://github.com/conda-forge/kernels-feedstock.git
+	path = feedstocks/kernels
+	branch = refs/heads/main
