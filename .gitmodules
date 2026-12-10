@@ -121198,3 +121198,7 @@
 	url = https://github.com/conda-forge/opentelemetry-instrumentation-aiohttp-server-feedstock.git
 	path = feedstocks/opentelemetry-instrumentation-aiohttp-server
 	branch = refs/heads/main
+[submodule "opentelemetry-instrumentation-pymssql"]
+	url = https://github.com/conda-forge/opentelemetry-instrumentation-pymssql-feedstock.git
+	path = feedstocks/opentelemetry-instrumentation-pymssql
+	branch = refs/heads/main
