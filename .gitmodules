@@ -121186,3 +121186,7 @@
 	url = https://github.com/conda-forge/opentelemetry-instrumentation-google-genai-feedstock.git
 	path = feedstocks/opentelemetry-instrumentation-google-genai
 	branch = refs/heads/main
+[submodule "kernels-data"]
+	url = https://github.com/conda-forge/kernels-data-feedstock.git
+	path = feedstocks/kernels-data
+	branch = refs/heads/main
