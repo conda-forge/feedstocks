@@ -121226,3 +121226,7 @@
 	url = https://github.com/conda-forge/fastapi-cloud-cli-feedstock.git
 	path = feedstocks/fastapi-cloud-cli
 	branch = refs/heads/main
+[submodule "agent-detector"]
+	url = https://github.com/conda-forge/agent-detector-feedstock.git
+	path = feedstocks/agent-detector
+	branch = refs/heads/main
