@@ -121222,3 +121222,7 @@
 	url = https://github.com/conda-forge/peptide-reconstitution-calc-feedstock.git
 	path = feedstocks/peptide-reconstitution-calc
 	branch = refs/heads/main
+[submodule "fastapi-cloud-cli"]
+	url = https://github.com/conda-forge/fastapi-cloud-cli-feedstock.git
+	path = feedstocks/fastapi-cloud-cli
+	branch = refs/heads/main
