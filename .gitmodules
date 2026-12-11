@@ -121242,3 +121242,7 @@
 	url = https://github.com/conda-forge/swatter-feedstock.git
 	path = feedstocks/swatter
 	branch = refs/heads/main
+[submodule "fastquadtree"]
+	url = https://github.com/conda-forge/fastquadtree-feedstock.git
+	path = feedstocks/fastquadtree
+	branch = refs/heads/main
