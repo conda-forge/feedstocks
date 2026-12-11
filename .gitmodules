@@ -121238,3 +121238,7 @@
 	url = https://github.com/conda-forge/flake8-async-feedstock.git
 	path = feedstocks/flake8-async
 	branch = refs/heads/main
+[submodule "swatter"]
+	url = https://github.com/conda-forge/swatter-feedstock.git
+	path = feedstocks/swatter
+	branch = refs/heads/main
