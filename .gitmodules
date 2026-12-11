@@ -121218,3 +121218,7 @@
 	url = https://github.com/conda-forge/tokie-feedstock.git
 	path = feedstocks/tokie
 	branch = refs/heads/main
+[submodule "peptide-reconstitution-calc"]
+	url = https://github.com/conda-forge/peptide-reconstitution-calc-feedstock.git
+	path = feedstocks/peptide-reconstitution-calc
+	branch = refs/heads/main
