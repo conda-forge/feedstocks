@@ -121230,3 +121230,7 @@
 	url = https://github.com/conda-forge/agent-detector-feedstock.git
 	path = feedstocks/agent-detector
 	branch = refs/heads/main
+[submodule "detect-installer"]
+	url = https://github.com/conda-forge/detect-installer-feedstock.git
+	path = feedstocks/detect-installer
+	branch = refs/heads/main
