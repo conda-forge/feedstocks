@@ -121234,3 +121234,7 @@
 	url = https://github.com/conda-forge/detect-installer-feedstock.git
 	path = feedstocks/detect-installer
 	branch = refs/heads/main
+[submodule "flake8-async"]
+	url = https://github.com/conda-forge/flake8-async-feedstock.git
+	path = feedstocks/flake8-async
+	branch = refs/heads/main
