@@ -121246,3 +121246,7 @@
 	url = https://github.com/conda-forge/fastquadtree-feedstock.git
 	path = feedstocks/fastquadtree
 	branch = refs/heads/main
+[submodule "papiex"]
+	url = https://github.com/conda-forge/papiex-feedstock.git
+	path = feedstocks/papiex
+	branch = refs/heads/main
