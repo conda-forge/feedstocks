@@ -121258,3 +121258,7 @@
 	url = https://github.com/conda-forge/sparsediffpy-feedstock.git
 	path = feedstocks/sparsediffpy
 	branch = refs/heads/main
+[submodule "indico-mcp"]
+	url = https://github.com/conda-forge/indico-mcp-feedstock.git
+	path = feedstocks/indico-mcp
+	branch = refs/heads/main
