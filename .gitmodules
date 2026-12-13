@@ -121254,3 +121254,7 @@
 	url = https://github.com/conda-forge/r-weightsvm-feedstock.git
 	path = feedstocks/r-weightsvm
 	branch = refs/heads/main
+[submodule "sparsediffpy"]
+	url = https://github.com/conda-forge/sparsediffpy-feedstock.git
+	path = feedstocks/sparsediffpy
+	branch = refs/heads/main
