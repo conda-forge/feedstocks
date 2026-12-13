@@ -121250,3 +121250,7 @@
 	url = https://github.com/conda-forge/papiex-feedstock.git
 	path = feedstocks/papiex
 	branch = refs/heads/main
+[submodule "r-weightsvm"]
+	url = https://github.com/conda-forge/r-weightsvm-feedstock.git
+	path = feedstocks/r-weightsvm
+	branch = refs/heads/main
