@@ -121294,3 +121294,7 @@
 	url = https://github.com/conda-forge/rgpot-feedstock.git
 	path = feedstocks/rgpot
 	branch = refs/heads/main
+[submodule "rocblas"]
+	url = https://github.com/conda-forge/rocblas-feedstock.git
+	path = feedstocks/rocblas
+	branch = refs/heads/main
