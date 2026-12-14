@@ -121274,3 +121274,7 @@
 	url = https://github.com/conda-forge/winnie-nfc-feedstock.git
 	path = feedstocks/winnie-nfc
 	branch = refs/heads/main
+[submodule "fetch-use"]
+	url = https://github.com/conda-forge/fetch-use-feedstock.git
+	path = feedstocks/fetch-use
+	branch = refs/heads/main
