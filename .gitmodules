@@ -121266,3 +121266,7 @@
 	url = https://github.com/conda-forge/jsondiffr-feedstock.git
 	path = feedstocks/jsondiffr
 	branch = refs/heads/main
+[submodule "readcon-core"]
+	url = https://github.com/conda-forge/readcon-core-feedstock.git
+	path = feedstocks/readcon-core
+	branch = refs/heads/main
