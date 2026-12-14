@@ -121282,3 +121282,7 @@
 	url = https://github.com/conda-forge/browser-harness-feedstock.git
 	path = feedstocks/browser-harness
 	branch = refs/heads/main
+[submodule "c4dynamics"]
+	url = https://github.com/conda-forge/c4dynamics-feedstock.git
+	path = feedstocks/c4dynamics
+	branch = refs/heads/main
