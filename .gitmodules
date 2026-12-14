@@ -121278,3 +121278,7 @@
 	url = https://github.com/conda-forge/fetch-use-feedstock.git
 	path = feedstocks/fetch-use
 	branch = refs/heads/main
+[submodule "browser-harness"]
+	url = https://github.com/conda-forge/browser-harness-feedstock.git
+	path = feedstocks/browser-harness
+	branch = refs/heads/main
