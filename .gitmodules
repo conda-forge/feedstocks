@@ -121270,3 +121270,7 @@
 	url = https://github.com/conda-forge/readcon-core-feedstock.git
 	path = feedstocks/readcon-core
 	branch = refs/heads/main
+[submodule "winnie-nfc"]
+	url = https://github.com/conda-forge/winnie-nfc-feedstock.git
+	path = feedstocks/winnie-nfc
+	branch = refs/heads/main
