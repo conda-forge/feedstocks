@@ -121286,3 +121286,7 @@
 	url = https://github.com/conda-forge/c4dynamics-feedstock.git
 	path = feedstocks/c4dynamics
 	branch = refs/heads/main
+[submodule "kuba-zip"]
+	url = https://github.com/conda-forge/kuba-zip-feedstock.git
+	path = feedstocks/kuba-zip
+	branch = refs/heads/main
