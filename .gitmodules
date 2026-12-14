@@ -121262,3 +121262,7 @@
 	url = https://github.com/conda-forge/indico-mcp-feedstock.git
 	path = feedstocks/indico-mcp
 	branch = refs/heads/main
+[submodule "jsondiffr"]
+	url = https://github.com/conda-forge/jsondiffr-feedstock.git
+	path = feedstocks/jsondiffr
+	branch = refs/heads/main
