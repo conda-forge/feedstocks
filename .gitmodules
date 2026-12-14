@@ -121290,3 +121290,7 @@
 	url = https://github.com/conda-forge/kuba-zip-feedstock.git
 	path = feedstocks/kuba-zip
 	branch = refs/heads/main
+[submodule "rgpot"]
+	url = https://github.com/conda-forge/rgpot-feedstock.git
+	path = feedstocks/rgpot
+	branch = refs/heads/main
