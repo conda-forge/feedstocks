@@ -121346,3 +121346,7 @@
 	url = https://github.com/conda-forge/fastsafetensors-feedstock.git
 	path = feedstocks/fastsafetensors
 	branch = refs/heads/main
+[submodule "spey-pyhf"]
+	url = https://github.com/conda-forge/spey-pyhf-feedstock.git
+	path = feedstocks/spey-pyhf
+	branch = refs/heads/main
