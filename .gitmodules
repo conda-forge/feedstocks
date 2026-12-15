@@ -121310,3 +121310,7 @@
 	url = https://github.com/conda-forge/quant4d-feedstock.git
 	path = feedstocks/quant4d
 	branch = refs/heads/main
+[submodule "prepair"]
+	url = https://github.com/conda-forge/prepair-feedstock.git
+	path = feedstocks/prepair
+	branch = refs/heads/main
