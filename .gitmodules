@@ -121314,3 +121314,7 @@
 	url = https://github.com/conda-forge/prepair-feedstock.git
 	path = feedstocks/prepair
 	branch = refs/heads/main
+[submodule "tree-sitter-html"]
+	url = https://github.com/conda-forge/tree-sitter-html-feedstock.git
+	path = feedstocks/tree-sitter-html
+	branch = refs/heads/main
