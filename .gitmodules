@@ -121338,3 +121338,7 @@
 	url = https://github.com/conda-forge/lazy-importer-feedstock.git
 	path = feedstocks/lazy-importer
 	branch = refs/heads/main
+[submodule "python-sbom-backend"]
+	url = https://github.com/conda-forge/python-sbom-backend-feedstock.git
+	path = feedstocks/python-sbom-backend
+	branch = refs/heads/main
