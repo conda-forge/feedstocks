@@ -121302,3 +121302,7 @@
 	url = https://github.com/conda-forge/sidescantools-feedstock.git
 	path = feedstocks/sidescantools
 	branch = refs/heads/main
+[submodule "wireshark"]
+	url = https://github.com/conda-forge/wireshark-feedstock.git
+	path = feedstocks/wireshark
+	branch = refs/heads/main
