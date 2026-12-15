@@ -121342,3 +121342,7 @@
 	url = https://github.com/conda-forge/python-sbom-backend-feedstock.git
 	path = feedstocks/python-sbom-backend
 	branch = refs/heads/main
+[submodule "fastsafetensors"]
+	url = https://github.com/conda-forge/fastsafetensors-feedstock.git
+	path = feedstocks/fastsafetensors
+	branch = refs/heads/main
