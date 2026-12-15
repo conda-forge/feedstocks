@@ -121322,3 +121322,7 @@
 	url = https://github.com/conda-forge/tree-sitter-css-feedstock.git
 	path = feedstocks/tree-sitter-css
 	branch = refs/heads/main
+[submodule "tree-sitter-toml"]
+	url = https://github.com/conda-forge/tree-sitter-toml-feedstock.git
+	path = feedstocks/tree-sitter-toml
+	branch = refs/heads/main
