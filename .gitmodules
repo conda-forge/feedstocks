@@ -121306,3 +121306,7 @@
 	url = https://github.com/conda-forge/wireshark-feedstock.git
 	path = feedstocks/wireshark
 	branch = refs/heads/main
+[submodule "quant4d"]
+	url = https://github.com/conda-forge/quant4d-feedstock.git
+	path = feedstocks/quant4d
+	branch = refs/heads/main
