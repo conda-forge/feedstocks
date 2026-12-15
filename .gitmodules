@@ -121350,3 +121350,7 @@
 	url = https://github.com/conda-forge/spey-pyhf-feedstock.git
 	path = feedstocks/spey-pyhf
 	branch = refs/heads/main
+[submodule "instanttensor"]
+	url = https://github.com/conda-forge/instanttensor-feedstock.git
+	path = feedstocks/instanttensor
+	branch = refs/heads/main
