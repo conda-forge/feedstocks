@@ -121354,3 +121354,7 @@
 	url = https://github.com/conda-forge/instanttensor-feedstock.git
 	path = feedstocks/instanttensor
 	branch = refs/heads/main
+[submodule "sc-save"]
+	url = https://github.com/conda-forge/sc-save-feedstock.git
+	path = feedstocks/sc-save
+	branch = refs/heads/main
