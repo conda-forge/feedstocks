@@ -121330,3 +121330,7 @@
 	url = https://github.com/conda-forge/tigl-feedstock.git
 	path = feedstocks/tigl
 	branch = refs/heads/main
+[submodule "grfive"]
+	url = https://github.com/conda-forge/grfive-feedstock.git
+	path = feedstocks/grfive
+	branch = refs/heads/main
