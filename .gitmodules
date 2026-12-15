@@ -121298,3 +121298,7 @@
 	url = https://github.com/conda-forge/rocblas-feedstock.git
 	path = feedstocks/rocblas
 	branch = refs/heads/main
+[submodule "sidescantools"]
+	url = https://github.com/conda-forge/sidescantools-feedstock.git
+	path = feedstocks/sidescantools
+	branch = refs/heads/main
