@@ -121334,3 +121334,7 @@
 	url = https://github.com/conda-forge/grfive-feedstock.git
 	path = feedstocks/grfive
 	branch = refs/heads/main
+[submodule "lazy-importer"]
+	url = https://github.com/conda-forge/lazy-importer-feedstock.git
+	path = feedstocks/lazy-importer
+	branch = refs/heads/main
