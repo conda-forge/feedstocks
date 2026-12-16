@@ -121362,3 +121362,7 @@
 	url = https://github.com/conda-forge/greybox-feedstock.git
 	path = feedstocks/greybox
 	branch = refs/heads/main
+[submodule "ggshield"]
+	url = https://github.com/conda-forge/ggshield-feedstock.git
+	path = feedstocks/ggshield
+	branch = refs/heads/main
