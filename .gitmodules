@@ -121374,3 +121374,7 @@
 	url = https://github.com/conda-forge/r-queryup-feedstock.git
 	path = feedstocks/r-queryup
 	branch = refs/heads/main
+[submodule "r-bedassle"]
+	url = https://github.com/conda-forge/r-bedassle-feedstock.git
+	path = feedstocks/r-bedassle
+	branch = refs/heads/main
