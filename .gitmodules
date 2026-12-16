@@ -121358,3 +121358,7 @@
 	url = https://github.com/conda-forge/sc-save-feedstock.git
 	path = feedstocks/sc-save
 	branch = refs/heads/main
+[submodule "greybox"]
+	url = https://github.com/conda-forge/greybox-feedstock.git
+	path = feedstocks/greybox
+	branch = refs/heads/main
