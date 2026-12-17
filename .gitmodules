@@ -121406,3 +121406,7 @@
 	url = https://github.com/conda-forge/hatch-ziglang-feedstock.git
 	path = feedstocks/hatch-ziglang
 	branch = refs/heads/main
+[submodule "spaday-evangelion"]
+	url = https://github.com/conda-forge/spaday-evangelion-feedstock.git
+	path = feedstocks/spaday-evangelion
+	branch = refs/heads/main
