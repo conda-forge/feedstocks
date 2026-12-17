@@ -121378,3 +121378,7 @@
 	url = https://github.com/conda-forge/r-bedassle-feedstock.git
 	path = feedstocks/r-bedassle
 	branch = refs/heads/main
+[submodule "r-bayesbio"]
+	url = https://github.com/conda-forge/r-bayesbio-feedstock.git
+	path = feedstocks/r-bayesbio
+	branch = refs/heads/main
