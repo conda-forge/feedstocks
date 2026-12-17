@@ -121402,3 +121402,7 @@
 	url = https://github.com/conda-forge/ccflow-fsspec-feedstock.git
 	path = feedstocks/ccflow-fsspec
 	branch = refs/heads/main
+[submodule "hatch-ziglang"]
+	url = https://github.com/conda-forge/hatch-ziglang-feedstock.git
+	path = feedstocks/hatch-ziglang
+	branch = refs/heads/main
