@@ -121394,3 +121394,7 @@
 	url = https://github.com/conda-forge/tnz-feedstock.git
 	path = feedstocks/tnz
 	branch = refs/heads/main
+[submodule "r-clevr"]
+	url = https://github.com/conda-forge/r-clevr-feedstock.git
+	path = feedstocks/r-clevr
+	branch = refs/heads/main
