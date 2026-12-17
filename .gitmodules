@@ -121398,3 +121398,7 @@
 	url = https://github.com/conda-forge/r-clevr-feedstock.git
 	path = feedstocks/r-clevr
 	branch = refs/heads/main
+[submodule "ccflow-fsspec"]
+	url = https://github.com/conda-forge/ccflow-fsspec-feedstock.git
+	path = feedstocks/ccflow-fsspec
+	branch = refs/heads/main
