@@ -121414,3 +121414,7 @@
 	url = https://github.com/conda-forge/spaday-collab-feedstock.git
 	path = feedstocks/spaday-collab
 	branch = refs/heads/main
+[submodule "spaday-magicui"]
+	url = https://github.com/conda-forge/spaday-magicui-feedstock.git
+	path = feedstocks/spaday-magicui
+	branch = refs/heads/main
