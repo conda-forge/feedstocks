@@ -121382,3 +121382,7 @@
 	url = https://github.com/conda-forge/r-bayesbio-feedstock.git
 	path = feedstocks/r-bayesbio
 	branch = refs/heads/main
+[submodule "ultrafast-pycocotools"]
+	url = https://github.com/conda-forge/ultrafast-pycocotools-feedstock.git
+	path = feedstocks/ultrafast-pycocotools
+	branch = refs/heads/main
