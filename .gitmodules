@@ -121422,3 +121422,7 @@
 	url = https://github.com/conda-forge/tom-swe-feedstock.git
 	path = feedstocks/tom-swe
 	branch = refs/heads/main
+[submodule "pyskills"]
+	url = https://github.com/conda-forge/pyskills-feedstock.git
+	path = feedstocks/pyskills
+	branch = refs/heads/main
