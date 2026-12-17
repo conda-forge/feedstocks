@@ -121386,3 +121386,7 @@
 	url = https://github.com/conda-forge/ultrafast-pycocotools-feedstock.git
 	path = feedstocks/ultrafast-pycocotools
 	branch = refs/heads/main
+[submodule "airllm"]
+	url = https://github.com/conda-forge/airllm-feedstock.git
+	path = feedstocks/airllm
+	branch = refs/heads/main
