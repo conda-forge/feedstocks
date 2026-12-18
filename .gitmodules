@@ -121442,3 +121442,7 @@
 	url = https://github.com/conda-forge/hazelcast-python-client-feedstock.git
 	path = feedstocks/hazelcast-python-client
 	branch = refs/heads/main
+[submodule "hercules-hyperion"]
+	url = https://github.com/conda-forge/hercules-hyperion-feedstock.git
+	path = feedstocks/hercules-hyperion
+	branch = refs/heads/main
