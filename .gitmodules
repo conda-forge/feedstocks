@@ -121430,3 +121430,7 @@
 	url = https://github.com/conda-forge/manuscript-guard-feedstock.git
 	path = feedstocks/manuscript-guard
 	branch = refs/heads/main
+[submodule "coheriq"]
+	url = https://github.com/conda-forge/coheriq-feedstock.git
+	path = feedstocks/coheriq
+	branch = refs/heads/main
