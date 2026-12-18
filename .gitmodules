@@ -121438,3 +121438,7 @@
 	url = https://github.com/conda-forge/r-cdm-feedstock.git
 	path = feedstocks/r-cdm
 	branch = refs/heads/main
+[submodule "hazelcast-python-client"]
+	url = https://github.com/conda-forge/hazelcast-python-client-feedstock.git
+	path = feedstocks/hazelcast-python-client
+	branch = refs/heads/main
