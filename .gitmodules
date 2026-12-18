@@ -121446,3 +121446,7 @@
 	url = https://github.com/conda-forge/hercules-hyperion-feedstock.git
 	path = feedstocks/hercules-hyperion
 	branch = refs/heads/main
+[submodule "slicot"]
+	url = https://github.com/conda-forge/slicot-feedstock.git
+	path = feedstocks/slicot
+	branch = refs/heads/main
