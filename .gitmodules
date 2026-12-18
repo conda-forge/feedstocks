@@ -121434,3 +121434,7 @@
 	url = https://github.com/conda-forge/coheriq-feedstock.git
 	path = feedstocks/coheriq
 	branch = refs/heads/main
+[submodule "r-cdm"]
+	url = https://github.com/conda-forge/r-cdm-feedstock.git
+	path = feedstocks/r-cdm
+	branch = refs/heads/main
