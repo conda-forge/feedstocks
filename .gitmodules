@@ -121426,3 +121426,7 @@
 	url = https://github.com/conda-forge/pyskills-feedstock.git
 	path = feedstocks/pyskills
 	branch = refs/heads/main
+[submodule "manuscript-guard"]
+	url = https://github.com/conda-forge/manuscript-guard-feedstock.git
+	path = feedstocks/manuscript-guard
+	branch = refs/heads/main
