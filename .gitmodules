@@ -121458,3 +121458,7 @@
 	url = https://github.com/conda-forge/bmad-eval-quality-feedstock.git
 	path = feedstocks/bmad-eval-quality
 	branch = refs/heads/main
+[submodule "polars-readstat"]
+	url = https://github.com/conda-forge/polars-readstat-feedstock.git
+	path = feedstocks/polars-readstat
+	branch = refs/heads/main
