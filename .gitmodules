@@ -121450,3 +121450,7 @@
 	url = https://github.com/conda-forge/slicot-feedstock.git
 	path = feedstocks/slicot
 	branch = refs/heads/main
+[submodule "r-tam"]
+	url = https://github.com/conda-forge/r-tam-feedstock.git
+	path = feedstocks/r-tam
+	branch = refs/heads/main
