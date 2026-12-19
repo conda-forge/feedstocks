@@ -121454,3 +121454,7 @@
 	url = https://github.com/conda-forge/r-tam-feedstock.git
 	path = feedstocks/r-tam
 	branch = refs/heads/main
+[submodule "bmad-eval-quality"]
+	url = https://github.com/conda-forge/bmad-eval-quality-feedstock.git
+	path = feedstocks/bmad-eval-quality
+	branch = refs/heads/main
