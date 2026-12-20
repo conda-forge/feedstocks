@@ -121462,3 +121462,7 @@
 	url = https://github.com/conda-forge/polars-readstat-feedstock.git
 	path = feedstocks/polars-readstat
 	branch = refs/heads/main
+[submodule "r-sfarrow"]
+	url = https://github.com/conda-forge/r-sfarrow-feedstock.git
+	path = feedstocks/r-sfarrow
+	branch = refs/heads/main
