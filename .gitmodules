@@ -121466,3 +121466,7 @@
 	url = https://github.com/conda-forge/r-sfarrow-feedstock.git
 	path = feedstocks/r-sfarrow
 	branch = refs/heads/main
+[submodule "ipyradiacode"]
+	url = https://github.com/conda-forge/ipyradiacode-feedstock.git
+	path = feedstocks/ipyradiacode
+	branch = refs/heads/main
