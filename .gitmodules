@@ -121478,3 +121478,7 @@
 	url = https://github.com/conda-forge/betterleaks-feedstock.git
 	path = feedstocks/betterleaks
 	branch = refs/heads/main
+[submodule "jety"]
+	url = https://github.com/conda-forge/jety-feedstock.git
+	path = feedstocks/jety
+	branch = refs/heads/main
