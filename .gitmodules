@@ -121486,3 +121486,7 @@
 	url = https://github.com/conda-forge/azure-functions-feedstock.git
 	path = feedstocks/azure-functions
 	branch = refs/heads/main
+[submodule "ipycore"]
+	url = https://github.com/conda-forge/ipycore-feedstock.git
+	path = feedstocks/ipycore
+	branch = refs/heads/main
