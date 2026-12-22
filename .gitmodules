@@ -121494,3 +121494,7 @@
 	url = https://github.com/conda-forge/mumble-voip-feedstock.git
 	path = feedstocks/mumble-voip
 	branch = refs/heads/main
+[submodule "fast-text-splitter"]
+	url = https://github.com/conda-forge/fast-text-splitter-feedstock.git
+	path = feedstocks/fast-text-splitter
+	branch = refs/heads/main
