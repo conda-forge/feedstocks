@@ -121490,3 +121490,7 @@
 	url = https://github.com/conda-forge/ipycore-feedstock.git
 	path = feedstocks/ipycore
 	branch = refs/heads/main
+[submodule "mumble-voip"]
+	url = https://github.com/conda-forge/mumble-voip-feedstock.git
+	path = feedstocks/mumble-voip
+	branch = refs/heads/main
