@@ -121482,3 +121482,7 @@
 	url = https://github.com/conda-forge/jety-feedstock.git
 	path = feedstocks/jety
 	branch = refs/heads/main
+[submodule "azure-functions"]
+	url = https://github.com/conda-forge/azure-functions-feedstock.git
+	path = feedstocks/azure-functions
+	branch = refs/heads/main
