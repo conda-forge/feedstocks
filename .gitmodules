@@ -121506,3 +121506,7 @@
 	url = https://github.com/conda-forge/rodlift-feedstock.git
 	path = feedstocks/rodlift
 	branch = refs/heads/main
+[submodule "prodimopy"]
+	url = https://github.com/conda-forge/prodimopy-feedstock.git
+	path = feedstocks/prodimopy
+	branch = refs/heads/main
