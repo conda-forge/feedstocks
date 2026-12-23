@@ -121502,3 +121502,7 @@
 	url = https://github.com/conda-forge/aidialog-feedstock.git
 	path = feedstocks/aidialog
 	branch = refs/heads/main
+[submodule "rodlift"]
+	url = https://github.com/conda-forge/rodlift-feedstock.git
+	path = feedstocks/rodlift
+	branch = refs/heads/main
