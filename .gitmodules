@@ -121518,3 +121518,7 @@
 	url = https://github.com/conda-forge/dapperdata-feedstock.git
 	path = feedstocks/dapperdata
 	branch = refs/heads/main
+[submodule "r-pbv"]
+	url = https://github.com/conda-forge/r-pbv-feedstock.git
+	path = feedstocks/r-pbv
+	branch = refs/heads/main
