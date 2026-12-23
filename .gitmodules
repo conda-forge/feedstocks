@@ -121510,3 +121510,7 @@
 	url = https://github.com/conda-forge/prodimopy-feedstock.git
 	path = feedstocks/prodimopy
 	branch = refs/heads/main
+[submodule "r-hera"]
+	url = https://github.com/conda-forge/r-hera-feedstock.git
+	path = feedstocks/r-hera
+	branch = refs/heads/main
