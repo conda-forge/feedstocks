@@ -121514,3 +121514,7 @@
 	url = https://github.com/conda-forge/r-hera-feedstock.git
 	path = feedstocks/r-hera
 	branch = refs/heads/main
+[submodule "dapperdata"]
+	url = https://github.com/conda-forge/dapperdata-feedstock.git
+	path = feedstocks/dapperdata
+	branch = refs/heads/main
