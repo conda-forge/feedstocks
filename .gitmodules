@@ -121546,3 +121546,7 @@
 	url = https://github.com/conda-forge/gpiodevice-feedstock.git
 	path = feedstocks/gpiodevice
 	branch = refs/heads/main
+[submodule "spidev"]
+	url = https://github.com/conda-forge/spidev-feedstock.git
+	path = feedstocks/spidev
+	branch = refs/heads/main
