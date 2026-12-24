@@ -121538,3 +121538,7 @@
 	url = https://github.com/conda-forge/r-rskc-feedstock.git
 	path = feedstocks/r-rskc
 	branch = refs/heads/main
+[submodule "inky"]
+	url = https://github.com/conda-forge/inky-feedstock.git
+	path = feedstocks/inky
+	branch = refs/heads/main
