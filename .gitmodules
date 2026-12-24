@@ -121542,3 +121542,7 @@
 	url = https://github.com/conda-forge/inky-feedstock.git
 	path = feedstocks/inky
 	branch = refs/heads/main
+[submodule "gpiodevice"]
+	url = https://github.com/conda-forge/gpiodevice-feedstock.git
+	path = feedstocks/gpiodevice
+	branch = refs/heads/main
