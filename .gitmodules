@@ -121534,3 +121534,7 @@
 	url = https://github.com/conda-forge/pdg-feedstock.git
 	path = feedstocks/pdg
 	branch = refs/heads/main
+[submodule "r-rskc"]
+	url = https://github.com/conda-forge/r-rskc-feedstock.git
+	path = feedstocks/r-rskc
+	branch = refs/heads/main
