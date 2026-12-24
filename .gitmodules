@@ -121526,3 +121526,7 @@
 	url = https://github.com/conda-forge/octave-io-feedstock.git
 	path = feedstocks/octave-io
 	branch = refs/heads/main
+[submodule "octave-struct"]
+	url = https://github.com/conda-forge/octave-struct-feedstock.git
+	path = feedstocks/octave-struct
+	branch = refs/heads/main
