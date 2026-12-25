@@ -121550,3 +121550,7 @@
 	url = https://github.com/conda-forge/spidev-feedstock.git
 	path = feedstocks/spidev
 	branch = refs/heads/main
+[submodule "octave-optim"]
+	url = https://github.com/conda-forge/octave-optim-feedstock.git
+	path = feedstocks/octave-optim
+	branch = refs/heads/main
