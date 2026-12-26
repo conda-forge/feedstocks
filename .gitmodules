@@ -121554,3 +121554,7 @@
 	url = https://github.com/conda-forge/octave-optim-feedstock.git
 	path = feedstocks/octave-optim
 	branch = refs/heads/main
+[submodule "ngcpp_proxy"]
+	url = https://github.com/conda-forge/ngcpp_proxy-feedstock.git
+	path = feedstocks/ngcpp_proxy
+	branch = refs/heads/main
