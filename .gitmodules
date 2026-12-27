@@ -121582,3 +121582,7 @@
 	url = https://github.com/conda-forge/pyclsp-feedstock.git
 	path = feedstocks/pyclsp
 	branch = refs/heads/main
+[submodule "pyigras"]
+	url = https://github.com/conda-forge/pyigras-feedstock.git
+	path = feedstocks/pyigras
+	branch = refs/heads/main
