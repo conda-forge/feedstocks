@@ -121618,3 +121618,7 @@
 	url = https://github.com/conda-forge/r-jupyter.errors-feedstock.git
 	path = feedstocks/r-jupyter.errors
 	branch = refs/heads/main
+[submodule "pyusort"]
+	url = https://github.com/conda-forge/pyusort-feedstock.git
+	path = feedstocks/pyusort
+	branch = refs/heads/main
