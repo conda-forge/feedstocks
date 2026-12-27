@@ -121646,3 +121646,7 @@
 	url = https://github.com/conda-forge/pypanelrev-feedstock.git
 	path = feedstocks/pypanelrev
 	branch = refs/heads/main
+[submodule "jupyterlab-r-errors"]
+	url = https://github.com/conda-forge/jupyterlab-r-errors-feedstock.git
+	path = feedstocks/jupyterlab-r-errors
+	branch = refs/heads/main
