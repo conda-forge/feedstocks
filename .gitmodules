@@ -121598,3 +121598,7 @@
 	url = https://github.com/conda-forge/octave-mconvertu-feedstock.git
 	path = feedstocks/octave-mconvertu
 	branch = refs/heads/main
+[submodule "r-jupyter.notifications"]
+	url = https://github.com/conda-forge/r-jupyter.notifications-feedstock.git
+	path = feedstocks/r-jupyter.notifications
+	branch = refs/heads/main
