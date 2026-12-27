@@ -121614,3 +121614,7 @@
 	url = https://github.com/conda-forge/octave-mclspl2-feedstock.git
 	path = feedstocks/octave-mclspl2
 	branch = refs/heads/main
+[submodule "r-jupyter.errors"]
+	url = https://github.com/conda-forge/r-jupyter.errors-feedstock.git
+	path = feedstocks/r-jupyter.errors
+	branch = refs/heads/main
