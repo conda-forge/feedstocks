@@ -121638,3 +121638,7 @@
 	url = https://github.com/conda-forge/r-emoji-feedstock.git
 	path = feedstocks/r-emoji
 	branch = refs/heads/main
+[submodule "pypanelimport"]
+	url = https://github.com/conda-forge/pypanelimport-feedstock.git
+	path = feedstocks/pypanelimport
+	branch = refs/heads/main
