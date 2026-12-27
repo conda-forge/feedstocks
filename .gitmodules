@@ -121594,3 +121594,7 @@
 	url = https://github.com/conda-forge/pyconvertu-feedstock.git
 	path = feedstocks/pyconvertu
 	branch = refs/heads/main
+[submodule "octave-mconvertu"]
+	url = https://github.com/conda-forge/octave-mconvertu-feedstock.git
+	path = feedstocks/octave-mconvertu
+	branch = refs/heads/main
