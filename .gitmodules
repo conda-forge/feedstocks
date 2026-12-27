@@ -121578,3 +121578,7 @@
 	url = https://github.com/conda-forge/pylppinv-feedstock.git
 	path = feedstocks/pylppinv
 	branch = refs/heads/main
+[submodule "pyclsp"]
+	url = https://github.com/conda-forge/pyclsp-feedstock.git
+	path = feedstocks/pyclsp
+	branch = refs/heads/main
