@@ -121602,3 +121602,7 @@
 	url = https://github.com/conda-forge/r-jupyter.notifications-feedstock.git
 	path = feedstocks/r-jupyter.notifications
 	branch = refs/heads/main
+[submodule "r-jupyter.display"]
+	url = https://github.com/conda-forge/r-jupyter.display-feedstock.git
+	path = feedstocks/r-jupyter.display
+	branch = refs/heads/main
