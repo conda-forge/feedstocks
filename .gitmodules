@@ -121566,3 +121566,7 @@
 	url = https://github.com/conda-forge/octave-dynare-feedstock.git
 	path = feedstocks/octave-dynare
 	branch = refs/heads/main
+[submodule "jupytour"]
+	url = https://github.com/conda-forge/jupytour-feedstock.git
+	path = feedstocks/jupytour
+	branch = refs/heads/main
