@@ -121642,3 +121642,7 @@
 	url = https://github.com/conda-forge/pypanelimport-feedstock.git
 	path = feedstocks/pypanelimport
 	branch = refs/heads/main
+[submodule "pypanelrev"]
+	url = https://github.com/conda-forge/pypanelrev-feedstock.git
+	path = feedstocks/pypanelrev
+	branch = refs/heads/main
