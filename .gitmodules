@@ -121626,3 +121626,7 @@
 	url = https://github.com/conda-forge/octave-mtmpinvl2-feedstock.git
 	path = feedstocks/octave-mtmpinvl2
 	branch = refs/heads/main
+[submodule "jupyterlab-r-statusbar"]
+	url = https://github.com/conda-forge/jupyterlab-r-statusbar-feedstock.git
+	path = feedstocks/jupyterlab-r-statusbar
+	branch = refs/heads/main
