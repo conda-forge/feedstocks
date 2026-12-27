@@ -121574,3 +121574,7 @@
 	url = https://github.com/conda-forge/pytmpinv-feedstock.git
 	path = feedstocks/pytmpinv
 	branch = refs/heads/main
+[submodule "pylppinv"]
+	url = https://github.com/conda-forge/pylppinv-feedstock.git
+	path = feedstocks/pylppinv
+	branch = refs/heads/main
