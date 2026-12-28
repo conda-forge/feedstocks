@@ -121670,3 +121670,7 @@
 	url = https://github.com/conda-forge/r-jupyter.statusbar-feedstock.git
 	path = feedstocks/r-jupyter.statusbar
 	branch = refs/heads/main
+[submodule "jule"]
+	url = https://github.com/conda-forge/jule-feedstock.git
+	path = feedstocks/jule
+	branch = refs/heads/main
