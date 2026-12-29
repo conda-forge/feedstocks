@@ -121682,3 +121682,7 @@
 	url = https://github.com/conda-forge/tldextract-rs-feedstock.git
 	path = feedstocks/tldextract-rs
 	branch = refs/heads/main
+[submodule "chianti-tools"]
+	url = https://github.com/conda-forge/chianti-tools-feedstock.git
+	path = feedstocks/chianti-tools
+	branch = refs/heads/main
