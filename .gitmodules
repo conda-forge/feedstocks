@@ -121686,3 +121686,7 @@
 	url = https://github.com/conda-forge/chianti-tools-feedstock.git
 	path = feedstocks/chianti-tools
 	branch = refs/heads/main
+[submodule "esl-psc"]
+	url = https://github.com/conda-forge/esl-psc-feedstock.git
+	path = feedstocks/esl-psc
+	branch = refs/heads/main
