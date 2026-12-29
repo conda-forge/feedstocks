@@ -121674,3 +121674,7 @@
 	url = https://github.com/conda-forge/jule-feedstock.git
 	path = feedstocks/jule
 	branch = refs/heads/main
+[submodule "isobase"]
+	url = https://github.com/conda-forge/isobase-feedstock.git
+	path = feedstocks/isobase
+	branch = refs/heads/main
