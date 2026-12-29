@@ -121690,3 +121690,7 @@
 	url = https://github.com/conda-forge/esl-psc-feedstock.git
 	path = feedstocks/esl-psc
 	branch = refs/heads/main
+[submodule "arize-otel"]
+	url = https://github.com/conda-forge/arize-otel-feedstock.git
+	path = feedstocks/arize-otel
+	branch = refs/heads/main
