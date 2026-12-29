@@ -121678,3 +121678,7 @@
 	url = https://github.com/conda-forge/isobase-feedstock.git
 	path = feedstocks/isobase
 	branch = refs/heads/main
+[submodule "tldextract-rs"]
+	url = https://github.com/conda-forge/tldextract-rs-feedstock.git
+	path = feedstocks/tldextract-rs
+	branch = refs/heads/main
