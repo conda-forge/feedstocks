@@ -121702,3 +121702,7 @@
 	url = https://github.com/conda-forge/rocthrust-feedstock.git
 	path = feedstocks/rocthrust
 	branch = refs/heads/main
+[submodule "nab"]
+	url = https://github.com/conda-forge/nab-feedstock.git
+	path = feedstocks/nab
+	branch = refs/heads/main
