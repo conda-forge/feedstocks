@@ -121734,3 +121734,7 @@
 	url = https://github.com/conda-forge/r-rpanelrev-feedstock.git
 	path = feedstocks/r-rpanelrev
 	branch = refs/heads/main
+[submodule "r-fnonlinear"]
+	url = https://github.com/conda-forge/r-fnonlinear-feedstock.git
+	path = feedstocks/r-fnonlinear
+	branch = refs/heads/main
