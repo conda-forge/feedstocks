@@ -121706,3 +121706,7 @@
 	url = https://github.com/conda-forge/nab-feedstock.git
 	path = feedstocks/nab
 	branch = refs/heads/main
+[submodule "cripser"]
+	url = https://github.com/conda-forge/cripser-feedstock.git
+	path = feedstocks/cripser
+	branch = refs/heads/main
