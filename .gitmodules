@@ -121718,3 +121718,7 @@
 	url = https://github.com/conda-forge/chaostoolkit-lib-feedstock.git
 	path = feedstocks/chaostoolkit-lib
 	branch = refs/heads/main
+[submodule "r-dotenv"]
+	url = https://github.com/conda-forge/r-dotenv-feedstock.git
+	path = feedstocks/r-dotenv
+	branch = refs/heads/main
