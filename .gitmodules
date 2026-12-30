@@ -121758,3 +121758,7 @@
 	url = https://github.com/conda-forge/r-rpanelauto-feedstock.git
 	path = feedstocks/r-rpanelauto
 	branch = refs/heads/main
+[submodule "r-jgd"]
+	url = https://github.com/conda-forge/r-jgd-feedstock.git
+	path = feedstocks/r-jgd
+	branch = refs/heads/main
