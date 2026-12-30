@@ -121694,3 +121694,7 @@
 	url = https://github.com/conda-forge/arize-otel-feedstock.git
 	path = feedstocks/arize-otel
 	branch = refs/heads/main
+[submodule "rocrand"]
+	url = https://github.com/conda-forge/rocrand-feedstock.git
+	path = feedstocks/rocrand
+	branch = refs/heads/main
