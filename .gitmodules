@@ -121738,3 +121738,7 @@
 	url = https://github.com/conda-forge/r-fnonlinear-feedstock.git
 	path = feedstocks/r-fnonlinear
 	branch = refs/heads/main
+[submodule "r-enrichit"]
+	url = https://github.com/conda-forge/r-enrichit-feedstock.git
+	path = feedstocks/r-enrichit
+	branch = refs/heads/main
