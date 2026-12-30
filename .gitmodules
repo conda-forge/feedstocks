@@ -121742,3 +121742,7 @@
 	url = https://github.com/conda-forge/r-enrichit-feedstock.git
 	path = feedstocks/r-enrichit
 	branch = refs/heads/main
+[submodule "r-airgr"]
+	url = https://github.com/conda-forge/r-airgr-feedstock.git
+	path = feedstocks/r-airgr
+	branch = refs/heads/main
