@@ -121714,3 +121714,7 @@
 	url = https://github.com/conda-forge/chaostoolkit-feedstock.git
 	path = feedstocks/chaostoolkit
 	branch = refs/heads/main
+[submodule "chaostoolkit-lib"]
+	url = https://github.com/conda-forge/chaostoolkit-lib-feedstock.git
+	path = feedstocks/chaostoolkit-lib
+	branch = refs/heads/main
