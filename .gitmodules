@@ -121726,3 +121726,7 @@
 	url = https://github.com/conda-forge/r-doubleml-feedstock.git
 	path = feedstocks/r-doubleml
 	branch = refs/heads/main
+[submodule "r-shinychat"]
+	url = https://github.com/conda-forge/r-shinychat-feedstock.git
+	path = feedstocks/r-shinychat
+	branch = refs/heads/main
