@@ -121750,3 +121750,7 @@
 	url = https://github.com/conda-forge/r-aisdk-feedstock.git
 	path = feedstocks/r-aisdk
 	branch = refs/heads/main
+[submodule "r-rconvertu"]
+	url = https://github.com/conda-forge/r-rconvertu-feedstock.git
+	path = feedstocks/r-rconvertu
+	branch = refs/heads/main
