@@ -121762,3 +121762,7 @@
 	url = https://github.com/conda-forge/r-jgd-feedstock.git
 	path = feedstocks/r-jgd
 	branch = refs/heads/main
+[submodule "r-ggarrow"]
+	url = https://github.com/conda-forge/r-ggarrow-feedstock.git
+	path = feedstocks/r-ggarrow
+	branch = refs/heads/main
