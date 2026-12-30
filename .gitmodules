@@ -121770,3 +121770,7 @@
 	url = https://github.com/conda-forge/r-sess-feedstock.git
 	path = feedstocks/r-sess
 	branch = refs/heads/main
+[submodule "skillsctl"]
+	url = https://github.com/conda-forge/skillsctl-feedstock.git
+	path = feedstocks/skillsctl
+	branch = refs/heads/main
