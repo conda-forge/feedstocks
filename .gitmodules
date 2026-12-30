@@ -121710,3 +121710,7 @@
 	url = https://github.com/conda-forge/cripser-feedstock.git
 	path = feedstocks/cripser
 	branch = refs/heads/main
+[submodule "chaostoolkit"]
+	url = https://github.com/conda-forge/chaostoolkit-feedstock.git
+	path = feedstocks/chaostoolkit
+	branch = refs/heads/main
