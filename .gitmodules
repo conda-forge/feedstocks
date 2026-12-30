@@ -121766,3 +121766,7 @@
 	url = https://github.com/conda-forge/r-ggarrow-feedstock.git
 	path = feedstocks/r-ggarrow
 	branch = refs/heads/main
+[submodule "r-sess"]
+	url = https://github.com/conda-forge/r-sess-feedstock.git
+	path = feedstocks/r-sess
+	branch = refs/heads/main
