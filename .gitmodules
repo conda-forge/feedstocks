@@ -121722,3 +121722,7 @@
 	url = https://github.com/conda-forge/r-dotenv-feedstock.git
 	path = feedstocks/r-dotenv
 	branch = refs/heads/main
+[submodule "r-doubleml"]
+	url = https://github.com/conda-forge/r-doubleml-feedstock.git
+	path = feedstocks/r-doubleml
+	branch = refs/heads/main
