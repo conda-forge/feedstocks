@@ -121730,3 +121730,7 @@
 	url = https://github.com/conda-forge/r-shinychat-feedstock.git
 	path = feedstocks/r-shinychat
 	branch = refs/heads/main
+[submodule "r-rpanelrev"]
+	url = https://github.com/conda-forge/r-rpanelrev-feedstock.git
+	path = feedstocks/r-rpanelrev
+	branch = refs/heads/main
