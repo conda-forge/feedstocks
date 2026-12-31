@@ -121806,3 +121806,7 @@
 	url = https://github.com/conda-forge/r-qcc-feedstock.git
 	path = feedstocks/r-qcc
 	branch = refs/heads/main
+[submodule "jupyterlab-r-display"]
+	url = https://github.com/conda-forge/jupyterlab-r-display-feedstock.git
+	path = feedstocks/jupyterlab-r-display
+	branch = refs/heads/main
