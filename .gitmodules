@@ -121778,3 +121778,7 @@
 	url = https://github.com/conda-forge/pytest-freeze-feedstock.git
 	path = feedstocks/pytest-freeze
 	branch = refs/heads/main
+[submodule "r-watcher"]
+	url = https://github.com/conda-forge/r-watcher-feedstock.git
+	path = feedstocks/r-watcher
+	branch = refs/heads/main
