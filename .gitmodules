@@ -121782,3 +121782,7 @@
 	url = https://github.com/conda-forge/r-watcher-feedstock.git
 	path = feedstocks/r-watcher
 	branch = refs/heads/main
+[submodule "r-mclink"]
+	url = https://github.com/conda-forge/r-mclink-feedstock.git
+	path = feedstocks/r-mclink
+	branch = refs/heads/main
