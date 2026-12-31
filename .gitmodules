@@ -121830,3 +121830,7 @@
 	url = https://github.com/conda-forge/jupyterlab-r-progress-feedstock.git
 	path = feedstocks/jupyterlab-r-progress
 	branch = refs/heads/main
+[submodule "r-jupyter.progress"]
+	url = https://github.com/conda-forge/r-jupyter.progress-feedstock.git
+	path = feedstocks/r-jupyter.progress
+	branch = refs/heads/main
