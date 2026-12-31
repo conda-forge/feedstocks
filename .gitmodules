@@ -121810,3 +121810,7 @@
 	url = https://github.com/conda-forge/jupyterlab-r-display-feedstock.git
 	path = feedstocks/jupyterlab-r-display
 	branch = refs/heads/main
+[submodule "r-infercsn"]
+	url = https://github.com/conda-forge/r-infercsn-feedstock.git
+	path = feedstocks/r-infercsn
+	branch = refs/heads/main
