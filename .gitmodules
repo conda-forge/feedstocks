@@ -121826,3 +121826,7 @@
 	url = https://github.com/conda-forge/r-crstools-feedstock.git
 	path = feedstocks/r-crstools
 	branch = refs/heads/main
+[submodule "jupyterlab-r-progress"]
+	url = https://github.com/conda-forge/jupyterlab-r-progress-feedstock.git
+	path = feedstocks/jupyterlab-r-progress
+	branch = refs/heads/main
