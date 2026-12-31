@@ -121798,3 +121798,7 @@
 	url = https://github.com/conda-forge/r-rlppinv-feedstock.git
 	path = feedstocks/r-rlppinv
 	branch = refs/heads/main
+[submodule "r-rclsp"]
+	url = https://github.com/conda-forge/r-rclsp-feedstock.git
+	path = feedstocks/r-rclsp
+	branch = refs/heads/main
