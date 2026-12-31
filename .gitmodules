@@ -121818,3 +121818,7 @@
 	url = https://github.com/conda-forge/r-quadmesh-feedstock.git
 	path = feedstocks/r-quadmesh
 	branch = refs/heads/main
+[submodule "r-stochtree"]
+	url = https://github.com/conda-forge/r-stochtree-feedstock.git
+	path = feedstocks/r-stochtree
+	branch = refs/heads/main
