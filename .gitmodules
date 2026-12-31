@@ -121774,3 +121774,7 @@
 	url = https://github.com/conda-forge/skillsctl-feedstock.git
 	path = feedstocks/skillsctl
 	branch = refs/heads/main
+[submodule "pytest-freeze"]
+	url = https://github.com/conda-forge/pytest-freeze-feedstock.git
+	path = feedstocks/pytest-freeze
+	branch = refs/heads/main
