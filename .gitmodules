@@ -121802,3 +121802,7 @@
 	url = https://github.com/conda-forge/r-rclsp-feedstock.git
 	path = feedstocks/r-rclsp
 	branch = refs/heads/main
+[submodule "r-qcc"]
+	url = https://github.com/conda-forge/r-qcc-feedstock.git
+	path = feedstocks/r-qcc
+	branch = refs/heads/main
