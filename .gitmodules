@@ -121822,3 +121822,7 @@
 	url = https://github.com/conda-forge/r-stochtree-feedstock.git
 	path = feedstocks/r-stochtree
 	branch = refs/heads/main
+[submodule "r-crstools"]
+	url = https://github.com/conda-forge/r-crstools-feedstock.git
+	path = feedstocks/r-crstools
+	branch = refs/heads/main
