@@ -121814,3 +121814,7 @@
 	url = https://github.com/conda-forge/r-infercsn-feedstock.git
 	path = feedstocks/r-infercsn
 	branch = refs/heads/main
+[submodule "r-quadmesh"]
+	url = https://github.com/conda-forge/r-quadmesh-feedstock.git
+	path = feedstocks/r-quadmesh
+	branch = refs/heads/main
