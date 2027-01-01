@@ -121946,3 +121946,7 @@
 	url = https://github.com/conda-forge/r-jupyter.run-feedstock.git
 	path = feedstocks/r-jupyter.run
 	branch = refs/heads/main
+[submodule "jupyterlab-r-run"]
+	url = https://github.com/conda-forge/jupyterlab-r-run-feedstock.git
+	path = feedstocks/jupyterlab-r-run
+	branch = refs/heads/main
