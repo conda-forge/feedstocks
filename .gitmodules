@@ -121902,3 +121902,7 @@
 	url = https://github.com/conda-forge/akko-mcp-trino-feedstock.git
 	path = feedstocks/akko-mcp-trino
 	branch = refs/heads/main
+[submodule "dokimi"]
+	url = https://github.com/conda-forge/dokimi-feedstock.git
+	path = feedstocks/dokimi
+	branch = refs/heads/main
