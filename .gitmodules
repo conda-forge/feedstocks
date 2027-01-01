@@ -121842,3 +121842,7 @@
 	url = https://github.com/conda-forge/langgraph-checkpoint-mongodb-feedstock.git
 	path = feedstocks/langgraph-checkpoint-mongodb
 	branch = refs/heads/main
+[submodule "langgraph-checkpoint-redis"]
+	url = https://github.com/conda-forge/langgraph-checkpoint-redis-feedstock.git
+	path = feedstocks/langgraph-checkpoint-redis
+	branch = refs/heads/main
