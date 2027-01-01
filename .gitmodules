@@ -121966,3 +121966,7 @@
 	url = https://github.com/conda-forge/httpx2-respx-feedstock.git
 	path = feedstocks/httpx2-respx
 	branch = refs/heads/main
+[submodule "e3sm-polaris"]
+	url = https://github.com/conda-forge/e3sm-polaris-feedstock.git
+	path = feedstocks/e3sm-polaris
+	branch = refs/heads/main
