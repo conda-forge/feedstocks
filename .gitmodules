@@ -121930,3 +121930,7 @@
 	url = https://github.com/conda-forge/oxview-feedstock.git
 	path = feedstocks/oxview
 	branch = refs/heads/main
+[submodule "pygeofetch"]
+	url = https://github.com/conda-forge/pygeofetch-feedstock.git
+	path = feedstocks/pygeofetch
+	branch = refs/heads/main
