@@ -121914,3 +121914,7 @@
 	url = https://github.com/conda-forge/frobby-feedstock.git
 	path = feedstocks/frobby
 	branch = refs/heads/main
+[submodule "gdar-orbit"]
+	url = https://github.com/conda-forge/gdar-orbit-feedstock.git
+	path = feedstocks/gdar-orbit
+	branch = refs/heads/main
