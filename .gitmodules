@@ -121858,3 +121858,7 @@
 	url = https://github.com/conda-forge/mpc-designation-feedstock.git
 	path = feedstocks/mpc-designation
 	branch = refs/heads/main
+[submodule "compas_ghpython"]
+	url = https://github.com/conda-forge/compas_ghpython-feedstock.git
+	path = feedstocks/compas_ghpython
+	branch = refs/heads/main
