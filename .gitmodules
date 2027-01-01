@@ -121934,3 +121934,7 @@
 	url = https://github.com/conda-forge/pygeofetch-feedstock.git
 	path = feedstocks/pygeofetch
 	branch = refs/heads/main
+[submodule "cocoindex-code"]
+	url = https://github.com/conda-forge/cocoindex-code-feedstock.git
+	path = feedstocks/cocoindex-code
+	branch = refs/heads/main
