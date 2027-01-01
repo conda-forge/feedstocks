@@ -121962,3 +121962,7 @@
 	url = https://github.com/conda-forge/r-rtmb-feedstock.git
 	path = feedstocks/r-rtmb
 	branch = refs/heads/main
+[submodule "httpx2-respx"]
+	url = https://github.com/conda-forge/httpx2-respx-feedstock.git
+	path = feedstocks/httpx2-respx
+	branch = refs/heads/main
