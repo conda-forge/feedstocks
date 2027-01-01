@@ -121874,3 +121874,7 @@
 	url = https://github.com/conda-forge/precice-adapter-schema-feedstock.git
 	path = feedstocks/precice-adapter-schema
 	branch = refs/heads/main
+[submodule "compas_blender"]
+	url = https://github.com/conda-forge/compas_blender-feedstock.git
+	path = feedstocks/compas_blender
+	branch = refs/heads/main
