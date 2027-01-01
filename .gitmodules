@@ -121866,3 +121866,7 @@
 	url = https://github.com/conda-forge/compas_rhino-feedstock.git
 	path = feedstocks/compas_rhino
 	branch = refs/heads/main
+[submodule "reproj"]
+	url = https://github.com/conda-forge/reproj-feedstock.git
+	path = feedstocks/reproj
+	branch = refs/heads/main
