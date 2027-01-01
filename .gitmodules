@@ -121910,3 +121910,7 @@
 	url = https://github.com/conda-forge/fast-tsp-feedstock.git
 	path = feedstocks/fast-tsp
 	branch = refs/heads/main
+[submodule "frobby"]
+	url = https://github.com/conda-forge/frobby-feedstock.git
+	path = feedstocks/frobby
+	branch = refs/heads/main
