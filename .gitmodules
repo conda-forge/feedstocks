@@ -121834,3 +121834,7 @@
 	url = https://github.com/conda-forge/r-jupyter.progress-feedstock.git
 	path = feedstocks/r-jupyter.progress
 	branch = refs/heads/main
+[submodule "bmad-method-test-architecture-enterprise"]
+	url = https://github.com/conda-forge/bmad-method-test-architecture-enterprise-feedstock.git
+	path = feedstocks/bmad-method-test-architecture-enterprise
+	branch = refs/heads/main
