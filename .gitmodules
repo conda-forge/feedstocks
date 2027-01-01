@@ -121950,3 +121950,7 @@
 	url = https://github.com/conda-forge/jupyterlab-r-run-feedstock.git
 	path = feedstocks/jupyterlab-r-run
 	branch = refs/heads/main
+[submodule "sbd-eigensolver-python"]
+	url = https://github.com/conda-forge/sbd-eigensolver-python-feedstock.git
+	path = feedstocks/sbd-eigensolver-python
+	branch = refs/heads/main
