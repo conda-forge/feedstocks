@@ -121926,3 +121926,7 @@
 	url = https://github.com/conda-forge/py-hydroweb-feedstock.git
 	path = feedstocks/py-hydroweb
 	branch = refs/heads/main
+[submodule "oxview"]
+	url = https://github.com/conda-forge/oxview-feedstock.git
+	path = feedstocks/oxview
+	branch = refs/heads/main
