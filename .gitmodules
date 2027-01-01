@@ -121838,3 +121838,7 @@
 	url = https://github.com/conda-forge/bmad-method-test-architecture-enterprise-feedstock.git
 	path = feedstocks/bmad-method-test-architecture-enterprise
 	branch = refs/heads/main
+[submodule "langgraph-checkpoint-mongodb"]
+	url = https://github.com/conda-forge/langgraph-checkpoint-mongodb-feedstock.git
+	path = feedstocks/langgraph-checkpoint-mongodb
+	branch = refs/heads/main
