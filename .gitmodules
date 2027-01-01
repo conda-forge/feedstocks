@@ -121894,3 +121894,7 @@
 	url = https://github.com/conda-forge/llama-roofline-feedstock.git
 	path = feedstocks/llama-roofline
 	branch = refs/heads/main
+[submodule "pad_python"]
+	url = https://github.com/conda-forge/pad_python-feedstock.git
+	path = feedstocks/pad_python
+	branch = refs/heads/main
