@@ -121862,3 +121862,7 @@
 	url = https://github.com/conda-forge/compas_ghpython-feedstock.git
 	path = feedstocks/compas_ghpython
 	branch = refs/heads/main
+[submodule "compas_rhino"]
+	url = https://github.com/conda-forge/compas_rhino-feedstock.git
+	path = feedstocks/compas_rhino
+	branch = refs/heads/main
