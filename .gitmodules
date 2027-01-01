@@ -121886,3 +121886,7 @@
 	url = https://github.com/conda-forge/fepx-feedstock.git
 	path = feedstocks/fepx
 	branch = refs/heads/main
+[submodule "anyplotlib"]
+	url = https://github.com/conda-forge/anyplotlib-feedstock.git
+	path = feedstocks/anyplotlib
+	branch = refs/heads/main
