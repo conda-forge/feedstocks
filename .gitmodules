@@ -121846,3 +121846,7 @@
 	url = https://github.com/conda-forge/langgraph-checkpoint-redis-feedstock.git
 	path = feedstocks/langgraph-checkpoint-redis
 	branch = refs/heads/main
+[submodule "ligo-fir"]
+	url = https://github.com/conda-forge/ligo-fir-feedstock.git
+	path = feedstocks/ligo-fir
+	branch = refs/heads/main
