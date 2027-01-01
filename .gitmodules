@@ -121870,3 +121870,7 @@
 	url = https://github.com/conda-forge/reproj-feedstock.git
 	path = feedstocks/reproj
 	branch = refs/heads/main
+[submodule "precice-adapter-schema"]
+	url = https://github.com/conda-forge/precice-adapter-schema-feedstock.git
+	path = feedstocks/precice-adapter-schema
+	branch = refs/heads/main
