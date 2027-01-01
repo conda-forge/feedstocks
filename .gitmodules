@@ -121850,3 +121850,7 @@
 	url = https://github.com/conda-forge/ligo-fir-feedstock.git
 	path = feedstocks/ligo-fir
 	branch = refs/heads/main
+[submodule "benchx"]
+	url = https://github.com/conda-forge/benchx-feedstock.git
+	path = feedstocks/benchx
+	branch = refs/heads/main
