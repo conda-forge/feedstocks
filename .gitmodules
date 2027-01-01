@@ -121958,3 +121958,7 @@
 	url = https://github.com/conda-forge/diffpy.cmistructure-feedstock.git
 	path = feedstocks/diffpy.cmistructure
 	branch = refs/heads/main
+[submodule "r-rtmb"]
+	url = https://github.com/conda-forge/r-rtmb-feedstock.git
+	path = feedstocks/r-rtmb
+	branch = refs/heads/main
