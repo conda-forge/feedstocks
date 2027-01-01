@@ -121890,3 +121890,7 @@
 	url = https://github.com/conda-forge/anyplotlib-feedstock.git
 	path = feedstocks/anyplotlib
 	branch = refs/heads/main
+[submodule "llama-roofline"]
+	url = https://github.com/conda-forge/llama-roofline-feedstock.git
+	path = feedstocks/llama-roofline
+	branch = refs/heads/main
