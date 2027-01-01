@@ -121878,3 +121878,7 @@
 	url = https://github.com/conda-forge/compas_blender-feedstock.git
 	path = feedstocks/compas_blender
 	branch = refs/heads/main
+[submodule "napari-ome-zarr-navigator"]
+	url = https://github.com/conda-forge/napari-ome-zarr-navigator-feedstock.git
+	path = feedstocks/napari-ome-zarr-navigator
+	branch = refs/heads/main
