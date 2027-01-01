@@ -121954,3 +121954,7 @@
 	url = https://github.com/conda-forge/sbd-eigensolver-python-feedstock.git
 	path = feedstocks/sbd-eigensolver-python
 	branch = refs/heads/main
+[submodule "diffpy.cmistructure"]
+	url = https://github.com/conda-forge/diffpy.cmistructure-feedstock.git
+	path = feedstocks/diffpy.cmistructure
+	branch = refs/heads/main
