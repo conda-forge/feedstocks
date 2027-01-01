@@ -121854,3 +121854,7 @@
 	url = https://github.com/conda-forge/benchx-feedstock.git
 	path = feedstocks/benchx
 	branch = refs/heads/main
+[submodule "mpc-designation"]
+	url = https://github.com/conda-forge/mpc-designation-feedstock.git
+	path = feedstocks/mpc-designation
+	branch = refs/heads/main
