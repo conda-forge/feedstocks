@@ -121906,3 +121906,7 @@
 	url = https://github.com/conda-forge/dokimi-feedstock.git
 	path = feedstocks/dokimi
 	branch = refs/heads/main
+[submodule "fast-tsp"]
+	url = https://github.com/conda-forge/fast-tsp-feedstock.git
+	path = feedstocks/fast-tsp
+	branch = refs/heads/main
