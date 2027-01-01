@@ -121942,3 +121942,7 @@
 	url = https://github.com/conda-forge/materialite-feedstock.git
 	path = feedstocks/materialite
 	branch = refs/heads/main
+[submodule "r-jupyter.run"]
+	url = https://github.com/conda-forge/r-jupyter.run-feedstock.git
+	path = feedstocks/r-jupyter.run
+	branch = refs/heads/main
