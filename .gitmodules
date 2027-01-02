@@ -121986,3 +121986,7 @@
 	url = https://github.com/conda-forge/passoft-feedstock.git
 	path = feedstocks/passoft
 	branch = refs/heads/main
+[submodule "coolplot"]
+	url = https://github.com/conda-forge/coolplot-feedstock.git
+	path = feedstocks/coolplot
+	branch = refs/heads/main
