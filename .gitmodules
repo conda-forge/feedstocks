@@ -122034,3 +122034,7 @@
 	url = https://github.com/conda-forge/trnsci-feedstock.git
 	path = feedstocks/trnsci
 	branch = refs/heads/main
+[submodule "trnfft"]
+	url = https://github.com/conda-forge/trnfft-feedstock.git
+	path = feedstocks/trnfft
+	branch = refs/heads/main
