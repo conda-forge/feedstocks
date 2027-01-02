@@ -122046,3 +122046,7 @@
 	url = https://github.com/conda-forge/dseams-plumed-feedstock.git
 	path = feedstocks/dseams-plumed
 	branch = refs/heads/main
+[submodule "trnsolver"]
+	url = https://github.com/conda-forge/trnsolver-feedstock.git
+	path = feedstocks/trnsolver
+	branch = refs/heads/main
