@@ -121994,3 +121994,7 @@
 	url = https://github.com/conda-forge/tommos-feedstock.git
 	path = feedstocks/tommos
 	branch = refs/heads/main
+[submodule "pprepair"]
+	url = https://github.com/conda-forge/pprepair-feedstock.git
+	path = feedstocks/pprepair
+	branch = refs/heads/main
