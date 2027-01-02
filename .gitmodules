@@ -122026,3 +122026,7 @@
 	url = https://github.com/conda-forge/trnrand-feedstock.git
 	path = feedstocks/trnrand
 	branch = refs/heads/main
+[submodule "trnsparse"]
+	url = https://github.com/conda-forge/trnsparse-feedstock.git
+	path = feedstocks/trnsparse
+	branch = refs/heads/main
