@@ -122014,3 +122014,7 @@
 	url = https://github.com/conda-forge/stellarsolver-feedstock.git
 	path = feedstocks/stellarsolver
 	branch = refs/heads/main
+[submodule "trnblas"]
+	url = https://github.com/conda-forge/trnblas-feedstock.git
+	path = feedstocks/trnblas
+	branch = refs/heads/main
