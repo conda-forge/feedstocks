@@ -122018,3 +122018,7 @@
 	url = https://github.com/conda-forge/trnblas-feedstock.git
 	path = feedstocks/trnblas
 	branch = refs/heads/main
+[submodule "trntensor"]
+	url = https://github.com/conda-forge/trntensor-feedstock.git
+	path = feedstocks/trntensor
+	branch = refs/heads/main
