@@ -122050,3 +122050,7 @@
 	url = https://github.com/conda-forge/trnsolver-feedstock.git
 	path = feedstocks/trnsolver
 	branch = refs/heads/main
+[submodule "libseams"]
+	url = https://github.com/conda-forge/libseams-feedstock.git
+	path = feedstocks/libseams
+	branch = refs/heads/main
