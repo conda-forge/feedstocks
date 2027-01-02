@@ -122038,3 +122038,7 @@
 	url = https://github.com/conda-forge/trnfft-feedstock.git
 	path = feedstocks/trnfft
 	branch = refs/heads/main
+[submodule "linkcell"]
+	url = https://github.com/conda-forge/linkcell-feedstock.git
+	path = feedstocks/linkcell
+	branch = refs/heads/main
