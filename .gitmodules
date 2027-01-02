@@ -122022,3 +122022,7 @@
 	url = https://github.com/conda-forge/trntensor-feedstock.git
 	path = feedstocks/trntensor
 	branch = refs/heads/main
+[submodule "trnrand"]
+	url = https://github.com/conda-forge/trnrand-feedstock.git
+	path = feedstocks/trnrand
+	branch = refs/heads/main
