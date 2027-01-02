@@ -122030,3 +122030,7 @@
 	url = https://github.com/conda-forge/trnsparse-feedstock.git
 	path = feedstocks/trnsparse
 	branch = refs/heads/main
+[submodule "trnsci"]
+	url = https://github.com/conda-forge/trnsci-feedstock.git
+	path = feedstocks/trnsci
+	branch = refs/heads/main
