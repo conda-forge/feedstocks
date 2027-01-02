@@ -122010,3 +122010,7 @@
 	url = https://github.com/conda-forge/bartrs-feedstock.git
 	path = feedstocks/bartrs
 	branch = refs/heads/main
+[submodule "stellarsolver"]
+	url = https://github.com/conda-forge/stellarsolver-feedstock.git
+	path = feedstocks/stellarsolver
+	branch = refs/heads/main
