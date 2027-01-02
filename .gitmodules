@@ -121970,3 +121970,7 @@
 	url = https://github.com/conda-forge/e3sm-polaris-feedstock.git
 	path = feedstocks/e3sm-polaris
 	branch = refs/heads/main
+[submodule "memeplotlib"]
+	url = https://github.com/conda-forge/memeplotlib-feedstock.git
+	path = feedstocks/memeplotlib
+	branch = refs/heads/main
