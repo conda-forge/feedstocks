@@ -122042,3 +122042,7 @@
 	url = https://github.com/conda-forge/linkcell-feedstock.git
 	path = feedstocks/linkcell
 	branch = refs/heads/main
+[submodule "dseams-plumed"]
+	url = https://github.com/conda-forge/dseams-plumed-feedstock.git
+	path = feedstocks/dseams-plumed
+	branch = refs/heads/main
