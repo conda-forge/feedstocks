@@ -122002,3 +122002,7 @@
 	url = https://github.com/conda-forge/r-poolr-feedstock.git
 	path = feedstocks/r-poolr
 	branch = refs/heads/main
+[submodule "naijastats"]
+	url = https://github.com/conda-forge/naijastats-feedstock.git
+	path = feedstocks/naijastats
+	branch = refs/heads/main
