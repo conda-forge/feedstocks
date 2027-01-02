@@ -121990,3 +121990,7 @@
 	url = https://github.com/conda-forge/coolplot-feedstock.git
 	path = feedstocks/coolplot
 	branch = refs/heads/main
+[submodule "tommos"]
+	url = https://github.com/conda-forge/tommos-feedstock.git
+	path = feedstocks/tommos
+	branch = refs/heads/main
